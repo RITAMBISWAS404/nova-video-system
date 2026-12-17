@@ -1,0 +1,31 @@
+# Nova by Ambitio · Video design system
+
+> Brand guidelines and ready motion graphics for Nova by Ambitio reels, made for the Cardboard video editor. Near-black (#090909), Host Grotesk, one amber accent (#EFA022), and a gold journey line that carries the story.
+
+## Guidelines
+- [Visual guide](https://ritambiswas404.github.io/nova-video-system/): logos, colours, type, motion, canvas, components, recipes, footage, sound, voice
+- [brand.md](https://ritambiswas404.github.io/nova-video-system/brand.md): the whole guide as markdown
+- [tokens.json](https://ritambiswas404.github.io/nova-video-system/tokens.json): design tokens
+- [skill.md](https://ritambiswas404.github.io/nova-video-system/skill.md): the Nova reel skill (questions, steps, rules)
+
+## Motion graphics (Cardboard <code> graphics, 1080 x 1920; edit only cfg)
+- [index.json](https://ritambiswas404.github.io/nova-video-system/components/index.json): list with timing and use
+- [hook-title.tsx](https://ritambiswas404.github.io/nova-video-system/components/hook-title.tsx)
+- [caption-lockup.tsx](https://ritambiswas404.github.io/nova-video-system/components/caption-lockup.tsx)
+- [lower-third.tsx](https://ritambiswas404.github.io/nova-video-system/components/lower-third.tsx)
+- [chip.tsx](https://ritambiswas404.github.io/nova-video-system/components/chip.tsx)
+- [journey-line.tsx](https://ritambiswas404.github.io/nova-video-system/components/journey-line.tsx)
+- [stat-reveal.tsx](https://ritambiswas404.github.io/nova-video-system/components/stat-reveal.tsx)
+- [admit-card.tsx](https://ritambiswas404.github.io/nova-video-system/components/admit-card.tsx)
+- [compare-bars.tsx](https://ritambiswas404.github.io/nova-video-system/components/compare-bars.tsx)
+- [essay-card.tsx](https://ritambiswas404.github.io/nova-video-system/components/essay-card.tsx)
+- [quote-card.tsx](https://ritambiswas404.github.io/nova-video-system/components/quote-card.tsx)
+- [comment-cta.tsx](https://ritambiswas404.github.io/nova-video-system/components/comment-cta.tsx)
+- [end-card.tsx](https://ritambiswas404.github.io/nova-video-system/components/end-card.tsx)
+- [nova-plate.tsx](https://ritambiswas404.github.io/nova-video-system/components/nova-plate.tsx)
+
+## Logos
+- [Nova wordmark, white](https://ritambiswas404.github.io/nova-video-system/logos/nova-wordmark-white.svg)
+- [Nova wordmark, black](https://ritambiswas404.github.io/nova-video-system/logos/nova-wordmark-black.svg)
+- [Lockup, white](https://ritambiswas404.github.io/nova-video-system/logos/lockup-nova-ambitio-white.svg)
+- [Ambitio wordmark, white](https://ritambiswas404.github.io/nova-video-system/logos/ambitio-wordmark-white.svg)
