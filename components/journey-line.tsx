@@ -21,7 +21,7 @@ export default function Graphic({ time, width, height }) {
     ink: '#090909',
     white: '#FFFFFF',
     font: "'Host Grotesk', Inter, sans-serif",
-    glass: 'linear-gradient(180deg, rgba(255,255,255,0.26) 0%, rgba(255,255,255,0.12) 100%), rgba(16,16,16,0.45)',
+    glass: 'linear-gradient(180deg, rgba(255,255,255,0.12) 0%, rgba(255,255,255,0.05) 100%), rgba(18,18,18,0.66)',
   };
   const fr = (n) => n / 30;
   const clamp = (v) => Math.min(1, Math.max(0, v));
@@ -94,19 +94,19 @@ export default function Graphic({ time, width, height }) {
             style={{
               position: 'absolute',
               left: dotX[i],
-              top: yAt(dotX[i]) - 22 - 56,
+              top: yAt(dotX[i]) - 24 - 62,
               transform: `translateX(-50%) scale(${0.94 + 0.06 * e})`,
               opacity: e,
-              height: 56,
-              padding: '0 22px',
+              height: 62,
+              padding: '0 26px',
               display: 'flex',
               alignItems: 'center',
               borderRadius: 999,
               whiteSpace: 'nowrap',
               background: s.end ? T.amber : T.glass,
-              border: s.end ? 'none' : '1px solid rgba(255,255,255,0.18)',
+              border: s.end ? 'none' : '1px solid rgba(255,255,255,0.16)',
               color: s.end ? T.ink : T.white,
-              fontSize: 26,
+              fontSize: 29,
               fontWeight: s.end ? 600 : 500,
               letterSpacing: '-0.01em',
             }}

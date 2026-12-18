@@ -35,7 +35,7 @@ export default function Graphic({ time, width, height }) {
           position: 'absolute',
           inset: 0,
           opacity: glow,
-          background: 'radial-gradient(ellipse 80% 40% at 50% 100%, rgba(213,131,0,0.35) 0%, rgba(213,131,0,0.10) 45%, rgba(0,0,0,0) 100%)',
+          background: 'radial-gradient(ellipse 72% 20% at 50% 103%, rgba(239,160,34,0.36) 0%, rgba(239,160,34,0.12) 38%, rgba(239,160,34,0) 72%)',
         }}
       />
       <div style={{ position: 'absolute', left: 0, right: 0, top: 690, height: 160, overflow: 'hidden', display: 'flex', justifyContent: 'center' }}>

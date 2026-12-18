@@ -1,7 +1,7 @@
 // Nova · Compare bars
 // Them vs us in one look. Grey is the usual way, amber is ours. Two bars, one multiple.
-// Every figure needs its source on screen. Example figures are from nova.ambitio.club:
-// check them before you post.
+// Bars run left to right so both fit the 9:16 safe area. Every figure needs its source on screen.
+// Example figures are from nova.ambitio.club: check them before you post.
 // 1080 x 1920 (9:16). Edit only cfg.
 export default function Graphic({ time, width, height }) {
   const cfg = {
@@ -35,14 +35,13 @@ export default function Graphic({ time, width, height }) {
   const a = parseFloat(cfg.them.value);
   const b = parseFloat(cfg.us.value);
   const max = Math.max(a, b);
-  const maxH = 420;
-  const base = 1150;
+  const maxW = 600;
   const bars = [
-    { d: cfg.them, h: Math.max(96, (a / max) * maxH), x: 196, at: cfg.in + 0.5, frames: 16, ours: false },
-    { d: cfg.us, h: Math.max(96, (b / max) * maxH), x: 584, at: cfg.in + 0.85, frames: 24, ours: true },
+    { d: cfg.them, w: Math.max(96, (a / max) * maxW), y: 780, at: cfg.in + 0.5, frames: 16, ours: false },
+    { d: cfg.us, w: Math.max(96, (b / max) * maxW), y: 990, at: cfg.in + 0.85, frames: 26, ours: true },
   ];
   const decimals = (v) => (v.indexOf('.') >= 0 ? v.split('.')[1].length : 0);
-  const mult = easeOut(prog(cfg.in + 1.7, fr(8)));
+  const mult = easeOut(prog(cfg.in + 1.8, fr(8)));
 
   return (
     <div style={{ width, height, position: 'relative', fontFamily: T.font, opacity: 1 - leave, fontVariantNumeric: 'tabular-nums' }}>
@@ -69,67 +68,60 @@ export default function Graphic({ time, width, height }) {
           style={{
             display: 'flex',
             alignItems: 'baseline',
-            gap: 20,
-            marginTop: 36,
+            gap: 22,
+            marginTop: 40,
             opacity: mult,
             transform: `scale(${0.94 + 0.06 * mult})`,
             transformOrigin: 'left center',
           }}
         >
-          <div style={{ fontSize: 120, color: T.amber, letterSpacing: '-0.05em', lineHeight: 1 }}>{cfg.multiple}</div>
-          <div style={{ fontSize: 36, color: T.white, letterSpacing: '-0.02em' }}>{cfg.multipleLabel}</div>
+          <div style={{ fontSize: 132, color: T.white, letterSpacing: '-0.05em', lineHeight: 1 }}>{cfg.multiple}</div>
+          <div style={{ fontSize: 40, color: T.white, letterSpacing: '-0.025em' }}>{cfg.multipleLabel}</div>
         </div>
       </div>
       {bars.map((bar, i) => {
         const e = easeOut(prog(bar.at, fr(bar.frames)));
         const v = parseFloat(bar.d.value) * e;
         return (
-          <div key={i}>
+          <div key={i} style={{ position: 'absolute', left: 88, top: bar.y, width: 904 }}>
             <div
               style={{
-                position: 'absolute',
-                left: bar.x,
-                width: 300,
-                top: base - bar.h * e - 92,
-                fontSize: bar.ours ? 72 : 56,
-                letterSpacing: '-0.04em',
-                color: bar.ours ? T.amber : T.lead,
-                opacity: e,
-              }}
-            >
-              {v.toFixed(decimals(bar.d.value))}
-              <span style={{ fontSize: bar.ours ? 36 : 30, marginLeft: 4 }}>{bar.d.unit}</span>
-            </div>
-            <div
-              style={{
-                position: 'absolute',
-                left: bar.x,
-                top: base - bar.h,
-                width: 300,
-                height: bar.h,
-                borderRadius: 32,
-                transform: `scaleY(${e})`,
-                transformOrigin: 'center bottom',
-                background: bar.ours
-                  ? 'linear-gradient(180deg, #EFA022 0%, rgba(239,160,34,0.75) 60%, rgba(213,131,0,0.2) 100%)'
-                  : 'rgba(255,255,255,0.06)',
-                border: bar.ours ? 'none' : '1px solid rgba(255,255,255,0.08)',
-              }}
-            />
-            <div
-              style={{
-                position: 'absolute',
-                left: bar.x,
-                top: base + 22,
-                width: 300,
-                fontSize: 30,
+                fontSize: 34,
                 fontWeight: 500,
-                letterSpacing: '-0.01em',
-                color: bar.ours ? T.white : T.lead,
-                opacity: easeOut(prog(bar.at, fr(10))),
+                letterSpacing: '-0.015em',
+                color: bar.ours ? T.white : T.meta,
+                opacity: easeOut(prog(bar.at - fr(4), fr(10))),
               }}
             >
               {bar.d.label}
+            </div>
+            <div style={{ display: 'flex', alignItems: 'center', gap: 28, marginTop: 18 }}>
+              <div
+                style={{
+                  width: bar.w,
+                  height: 96,
+                  flexShrink: 0,
+                  borderRadius: 32,
+                  transform: `scaleX(${e})`,
+                  transformOrigin: 'left center',
+                  background: bar.ours ? 'linear-gradient(180deg, #F4B54A 0%, #EFA022 55%)' : 'rgba(255,255,255,0.10)',
+                  boxShadow: bar.ours ? 'inset 0 1px 0 rgba(255,255,255,0.35)' : 'inset 0 1px 0 rgba(255,255,255,0.10)',
+                }}
+              />
+              <div
+                style={{
+                  fontSize: bar.ours ? 88 : 72,
+                  lineHeight: 1,
+                  letterSpacing: '-0.045em',
+                  whiteSpace: 'nowrap',
+                  color: bar.ours ? T.amber : T.meta,
+                  opacity: e,
+                  transform: `translateX(${(e - 1) * (bar.w + 28)}px)`,
+                }}
+              >
+                {v.toFixed(decimals(bar.d.value))}
+                <span style={{ fontSize: bar.ours ? 44 : 36, marginLeft: 6, letterSpacing: '-0.02em' }}>{bar.d.unit}</span>
+              </div>
             </div>
           </div>
         );
@@ -138,8 +130,8 @@ export default function Graphic({ time, width, height }) {
         style={{
           position: 'absolute',
           left: 88,
-          top: base + 76,
-          fontSize: 22,
+          top: 1190,
+          fontSize: 26,
           color: T.lead,
           opacity: easeOut(prog(cfg.in + 1.2, fr(12))),
         }}

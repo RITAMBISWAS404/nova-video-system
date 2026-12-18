@@ -1,18 +1,139 @@
 {
-  "size": { "width": 1080, "height": 1920, "aspect": "9:16" },
+  "size": {
+    "width": 1080,
+    "height": 1920,
+    "aspect": "9:16"
+  },
   "components": [
-    { "id": "hook-title", "name": "Hook title", "loop": 3.6, "length": 3, "ground": "plate", "when": "0 to 3 s", "use": "The first words of the reel. Grey sets it up, white pays it off, amber on the one phrase that matters." },
-    { "id": "caption-lockup", "name": "Caption lockup", "loop": 6.4, "length": 6, "ground": "footage", "when": "All A-roll", "use": "Burned-in captions. Small connecting words, then the keyword large. Fill the word times from Cardboard's transcript." },
-    { "id": "lower-third", "name": "Lower third", "loop": 4.8, "length": 4.4, "ground": "footage", "when": "First 3 s of a speaker", "use": "Who is talking and why they matter. Once per person." },
-    { "id": "chip", "name": "Chip", "loop": 3.2, "length": 3, "ground": "footage", "when": "Any beat", "use": "Category, step or result. Two words where you can. Amber only for the result." },
-    { "id": "journey-line", "name": "Journey line", "loop": 6, "length": 6, "ground": "plate", "when": "Whole story", "use": "The signature. One gold line under the whole story, a dot per beat, a glowing dot on the admit. It carries across every cut." },
-    { "id": "stat-reveal", "name": "Stat reveal", "loop": 4, "length": 3.8, "ground": "plate", "when": "Proof beat", "use": "One number that matters, rolling up. The unit small, the meaning under it. One per scene." },
-    { "id": "admit-card", "name": "Admit card", "loop": 4.8, "length": 4.6, "ground": "footage", "when": "The payoff", "use": "The decision moment of a success story. The chime lands on the Admitted pill." },
-    { "id": "compare-bars", "name": "Compare bars", "loop": 5.6, "length": 5.4, "ground": "plate", "when": "Proof beat", "use": "Them vs us. Grey is the usual way, amber is ours. Source always on screen." },
-    { "id": "essay-card", "name": "Essay card", "loop": 7, "length": 6.8, "ground": "plate", "when": "Writing reels", "use": "Essays, SOPs, statements. Clichés struck through, the real moment highlighted." },
-    { "id": "quote-card", "name": "Quote", "loop": 5.2, "length": 5, "ground": "plate", "when": "Last story beat", "use": "A student or parent in their own words, quoted exactly." },
-    { "id": "comment-cta", "name": "Comment CTA", "loop": 5, "length": 5, "ground": "plate", "when": "Last 4 to 5 s", "use": "Comment one word to get something useful. Only promise what someone will really send." },
-    { "id": "end-card", "name": "End card", "loop": 3.2, "length": 3, "ground": "none", "when": "Last 2 to 3 s", "use": "Nova wordmark, by ambitio, one call to action. Cuts in over the last shot." },
-    { "id": "nova-plate", "name": "Nova plate", "loop": 4, "length": 5, "ground": "none", "when": "No footage", "use": "The ground for graphic-only scenes: near-black, one amber glow, fine grain. Optional grid and series header." }
+    {
+      "id": "hook-title",
+      "name": "Hook title",
+      "loop": 3.6,
+      "length": 3,
+      "ground": "plate",
+      "when": "0 to 3 s",
+      "use": "The first words of the reel. Grey sets it up, white pays it off, amber on the one phrase that matters.",
+      "still": "stills/hook-title.jpg"
+    },
+    {
+      "id": "caption-lockup",
+      "name": "Caption lockup",
+      "loop": 6.4,
+      "length": 6,
+      "ground": "footage",
+      "when": "All A-roll",
+      "use": "Burned-in captions. Small connecting words, then the keyword large. Fill the word times from Cardboard's transcript.",
+      "still": "stills/caption-lockup.jpg"
+    },
+    {
+      "id": "lower-third",
+      "name": "Lower third",
+      "loop": 4.8,
+      "length": 4.4,
+      "ground": "footage",
+      "when": "First 3 s of a speaker",
+      "use": "Who is talking and why they matter: a short amber label, the name, the credential. Once per person.",
+      "still": "stills/lower-third.jpg"
+    },
+    {
+      "id": "chip",
+      "name": "Chip",
+      "loop": 3.2,
+      "length": 3,
+      "ground": "footage",
+      "when": "Any beat",
+      "use": "Category, step or result. Two words where you can. Amber only for the result.",
+      "still": "stills/chip.jpg"
+    },
+    {
+      "id": "journey-line",
+      "name": "Journey line",
+      "loop": 6,
+      "length": 6,
+      "ground": "plate",
+      "when": "Whole story",
+      "use": "The signature. One gold line under the whole story, a dot per beat, a glowing dot on the admit. It carries across every cut.",
+      "still": "stills/journey-line.jpg"
+    },
+    {
+      "id": "stat-reveal",
+      "name": "Stat reveal",
+      "loop": 4,
+      "length": 3.8,
+      "ground": "plate",
+      "when": "Proof beat",
+      "use": "One number that matters, rolling up. The unit small, the meaning under it. One per scene.",
+      "still": "stills/stat-reveal.jpg"
+    },
+    {
+      "id": "admit-card",
+      "name": "Admit card",
+      "loop": 4.8,
+      "length": 4.6,
+      "ground": "footage",
+      "when": "The payoff",
+      "use": "The decision moment of a success story, on graphite glass. The chime lands on the Admitted pill.",
+      "still": "stills/admit-card.jpg"
+    },
+    {
+      "id": "compare-bars",
+      "name": "Compare bars",
+      "loop": 5.6,
+      "length": 5.4,
+      "ground": "plate",
+      "when": "Proof beat",
+      "use": "Them vs us. Grey is the usual way, amber is ours. The source always on screen.",
+      "still": "stills/compare-bars.jpg"
+    },
+    {
+      "id": "essay-card",
+      "name": "Essay card",
+      "loop": 7,
+      "length": 6.8,
+      "ground": "plate",
+      "when": "Writing reels",
+      "use": "Essays, SOPs, statements. Clichés struck through, the real line highlighted. No fake window chrome.",
+      "still": "stills/essay-card.jpg"
+    },
+    {
+      "id": "quote-card",
+      "name": "Quote",
+      "loop": 5.2,
+      "length": 5,
+      "ground": "plate",
+      "when": "Last story beat",
+      "use": "A student or parent in their own words, quoted exactly.",
+      "still": "stills/quote-card.jpg"
+    },
+    {
+      "id": "comment-cta",
+      "name": "Comment CTA",
+      "loop": 5,
+      "length": 5,
+      "ground": "plate",
+      "when": "Last 4 to 5 s",
+      "use": "Comment one word to get something useful. Only promise what someone will really send.",
+      "still": "stills/comment-cta.jpg"
+    },
+    {
+      "id": "end-card",
+      "name": "End card",
+      "loop": 3.2,
+      "length": 3,
+      "ground": "none",
+      "when": "Last 2 to 3 s",
+      "use": "Nova wordmark, by ambitio, one call to action. Cuts in over the last shot.",
+      "still": "stills/end-card.jpg"
+    },
+    {
+      "id": "nova-plate",
+      "name": "Nova plate",
+      "loop": 4,
+      "length": 5,
+      "ground": "none",
+      "when": "No footage",
+      "use": "The ground for graphic-only scenes: near-black, a low amber horizon light, fine grain. Optional series line and progress rail.",
+      "still": "stills/nova-plate.jpg"
+    }
   ]
 }

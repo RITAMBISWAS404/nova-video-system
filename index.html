@@ -4,9 +4,10 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Nova by Ambitio · Video design system</title>
-  <meta name="description" content="Brand guidelines for Nova by Ambitio videos and reels: logos, colours, typography, motion, voice, and ready motion graphics for Cardboard.">
+  <meta name="description" content="Brand guidelines for Nova by Ambitio videos and reels: logos, colours, typefaces, corners, motion, voice and imagery, plus thirteen motion graphics for Cardboard.">
   <meta name="robots" content="noindex">
   <meta name="theme-color" content="#090909">
+  <meta name="color-scheme" content="dark">
   <meta property="og:site_name" content="Nova by Ambitio">
   <meta property="og:title" content="Nova by Ambitio · Video design system">
   <meta property="og:description" content="Logos, colours, type, motion, voice and motion graphics for Nova reels.">
@@ -17,22 +18,22 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Host+Grotesk:wght@400;500;600&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=1">
+  <link rel="stylesheet" href="styles.css?v=2">
   <link rel="alternate" type="text/markdown" href="brand.md" title="Nova brand guidelines (markdown)">
+  <link rel="alternate" type="application/pdf" href="nova-brand-guidelines.pdf" title="Nova brand guidelines (PDF)">
 </head>
 <body>
 
 <header class="top">
   <div class="wrap">
-    <a class="brand" href="#top"><img src="logos/nova-wordmark-white.svg" alt="Nova logo" width="84" height="18"><span>Video design system</span></a>
-    <nav class="nav">
+    <a class="brand" href="#top"><img src="logos/nova-wordmark-white.svg" alt="Nova" width="75" height="16"><span>Video design system</span></a>
+    <nav class="nav" aria-label="Sections">
       <a href="#start">Start</a>
       <a href="#brand">Brand</a>
       <a href="#canvas">Canvas</a>
-      <a href="#components">Components</a>
+      <a href="#components">Graphics</a>
       <a href="#recipes">Recipes</a>
       <a href="#footage">Footage</a>
-      <a href="#sound">Sound</a>
       <a href="#voice">Voice</a>
       <a href="#files">Files</a>
     </nav>
@@ -42,431 +43,612 @@
 <main id="top">
 
 <!-- Hero -->
-<section class="hero" style="position:relative">
-  <div class="hero-glow"></div>
+<section class="hero">
   <div class="wrap">
     <div>
-      <p class="kicker">Nova by Ambitio · Video design system · v1</p>
-      <h1><span class="lead">Everything Cardboard needs</span><br>to cut a Nova reel.</h1>
-      <p class="sub">Colours, type, logos, motion, voice, and thirteen motion graphics that drop straight into a Cardboard timeline. Near-black, Host Grotesk, one amber accent, one gold line that carries the story.</p>
-      <div class="hero-facts">
-        <div><b>1080 × 1920</b>Reels first, 9:16</div>
-        <div><b>13</b>Motion graphics</div>
-        <div><b>4</b>Reel recipes</div>
-        <div><b>1</b>Accent: Nova amber</div>
+      <p class="hero-mark"><i></i>Nova by Ambitio · Video design system, version 2</p>
+      <h1><span class="lead">Everything Cardboard&nbsp;needs</span><br>to cut a Nova&nbsp;reel.</h1>
+      <p class="sub">The logos, colours, type, motion and voice of Nova, with thirteen motion graphics that paste straight into a Cardboard timeline. Near-black ground, white type, one amber accent, one gold line that carries the story.</p>
+      <div class="actions">
+        <button class="btn primary" data-copy-url="">Copy brand kit address</button>
+        <a class="btn" href="#skill">Get the Nova reel skill</a>
       </div>
     </div>
-    <div class="viewer" style="display:flex;justify-content:center">
-      <div class="stage hero-stage" data-hero="nova-plate,journey-line,hook-title" data-loop="6.2"><div class="ground plate"></div><div class="inner"></div></div>
+    <div>
+      <div class="stage hero-stage" data-hero="nova-plate,journey-line,hook-title" data-loop="6.2">
+        <img class="poster" src="stills/hero.jpg" alt="A Nova reel frame: a grey and amber hook title over the gold journey line on the near-black plate" width="540" height="960">
+        <div class="ground plate"></div><div class="inner"></div>
+      </div>
     </div>
+    <dl class="spec">
+      <div><dt>Canvas</dt><dd>1080 × 1920, 9:16</dd></div>
+      <div><dt>Frame rate</dt><dd>30 fps</dd></div>
+      <div><dt>Typeface</dt><dd>Host Grotesk</dd></div>
+      <div><dt>Accent</dt><dd><span class="sw"></span>Nova amber #EFA022</dd></div>
+    </dl>
   </div>
 </section>
 
 <!-- Start -->
-<section id="start">
+<section class="sec" id="start">
   <div class="wrap">
-    <div class="head">
-      <p class="kicker">01 · Start here</p>
-      <h2><span class="lead">Three steps.</span><br>Then every reel starts on brand.</h2>
-    </div>
-    <div class="grid g3 steps">
-      <div class="card step">
-        <h3>Make the brand kit</h3>
-        <p class="small">In Cardboard, open <b>Make your first brand kit</b>, paste this page's address and press <b>Create brand kit</b>. It reads the logos, colours, type, motion and voice below. If it asks for more sources, add the markdown guide.</p>
-        <div class="url"><code data-url=""></code><button class="btn" data-copy-url="">Copy</button></div>
-        <div class="url"><code data-url="brand.md"></code><button class="btn" data-copy-url="brand.md">Copy</button></div>
+    <div class="sec-label"><span class="n">01</span>Start</div>
+    <div>
+      <div class="head">
+        <h2><span class="lead">Three steps.</span><br>Then every reel starts on brand.</h2>
       </div>
-      <div class="card step">
-        <h3>Teach the Nova reel skill</h3>
-        <p class="small">In Cardboard, make a new skill called <b>Nova reel</b> and paste the skill text. It holds the questions to ask, the steps and the rules, so every edit follows the same craft.</p>
-        <p style="margin-top:14px"><a class="btn" href="#skill">Get the skill text</a></p>
-      </div>
-      <div class="card step">
-        <h3>Cut a reel</h3>
-        <p class="small">Attach the Nova kit to the project, add the A-roll and B-roll, then ask in Cardboard's chat:</p>
-        <p class="small" style="color:var(--color-text-meta)">“Use the Nova reel skill. Cut a 35 second success story for Thiru from these clips.”</p>
-        <p class="small">When it needs a graphic, press <b>Copy for Cardboard</b> on any component and paste it into the chat.</p>
+      <div class="steps">
+        <div class="step">
+          <div class="num">1</div>
+          <h3>Make the brand kit</h3>
+          <p>In Cardboard, open <b>Make your first brand kit</b>, paste this page's address and press <b>Create brand kit</b>. It reads the logos, colours, type, corners, motion, voice and imagery below. Add the markdown and PDF guides as extra sources.</p>
+          <div class="url"><code data-url=""></code><button class="btn sm" data-copy-url="">Copy</button></div>
+          <div class="url"><code data-url="brand.md"></code><button class="btn sm" data-copy-url="brand.md">Copy</button></div>
+          <div class="url"><code data-url="nova-brand-guidelines.pdf"></code><button class="btn sm" data-copy-url="nova-brand-guidelines.pdf">Copy</button></div>
+        </div>
+        <div class="step">
+          <div class="num">2</div>
+          <h3>Teach the Nova reel skill</h3>
+          <p>In Cardboard, make a skill called <b>Nova reel</b> and paste the skill text. It holds the questions to ask, the steps and the rules, so every edit follows the same craft.</p>
+          <p><a class="btn sm" href="#skill">Get the skill text</a></p>
+        </div>
+        <div class="step">
+          <div class="num">3</div>
+          <h3>Cut a reel</h3>
+          <p>Attach the Nova kit to the project, add the A-roll and B-roll, then ask in Cardboard's chat:</p>
+          <p class="quote">“Use the Nova reel skill. Cut a 35 second success story for Thiru from these clips.”</p>
+          <p>When it needs a graphic, press <b>Copy for Cardboard</b> on any graphic below and paste it into the chat.</p>
+        </div>
       </div>
     </div>
   </div>
 </section>
 
 <!-- Brand -->
-<section id="brand">
+<section class="sec" id="brand">
   <div class="wrap">
-    <div class="head">
-      <p class="kicker">02 · Brand</p>
-      <h2><span class="lead">Nova runs on black with amber.</span><br>One accent per frame.</h2>
-      <p class="sub">Nova is the undergraduate brand of Ambitio. Its reels are calm, editorial and dark: a near-black ground, white type, amber only on the one thing that matters. Never mix it with the PhD look (white and crimson).</p>
-    </div>
+    <div class="sec-label"><span class="n">02</span>Brand</div>
+    <div>
+      <div class="head">
+        <h2><span class="lead">Nova runs on black with amber.</span><br>One accent per frame.</h2>
+        <p class="sub">Nova is the undergraduate brand of Ambitio. Its reels are calm, editorial and dark: a near-black ground, white type, amber only on the one thing that matters. Never mix it with the PhD look (white and crimson).</p>
+      </div>
 
-    <div class="sub-head" id="logos"><h3>Logos</h3><span class="small">White on dark is primary. Never recolour, stretch or add effects.</span></div>
-    <div class="grid g3">
-      <div class="logo-tile">
-        <div class="art dark"><img src="logos/nova-wordmark-white.svg" alt="Nova logo, primary, white for dark backgrounds"></div>
-        <div class="meta"><div><b>Nova wordmark · primary</b><span class="small">White, for dark backgrounds</span></div><span class="small"><a href="logos/nova-wordmark-white.svg" download>SVG</a> · <a href="logos/nova-wordmark-white.png" download>PNG</a></span></div>
-      </div>
-      <div class="logo-tile">
-        <div class="art light"><img src="logos/nova-wordmark-black.svg" alt="Nova logo, black for light backgrounds"></div>
-        <div class="meta"><div><b>Nova wordmark · light</b><span class="small">Black, for light backgrounds</span></div><span class="small"><a href="logos/nova-wordmark-black.svg" download>SVG</a> · <a href="logos/nova-wordmark-black.png" download>PNG</a></span></div>
-      </div>
-      <div class="logo-tile">
-        <div class="art dark wide"><img src="logos/lockup-nova-ambitio-white.svg" alt="Nova and Ambitio lockup, white for dark backgrounds"></div>
-        <div class="meta"><div><b>Lockup · nova left, ambitio right</b><span class="small">End cards. On covers: nova top left, ambitio top right.</span></div><span class="small"><a href="logos/lockup-nova-ambitio-white.svg" download>SVG</a> · <a href="logos/lockup-nova-ambitio-white.png" download>PNG</a></span></div>
-      </div>
-      <div class="logo-tile">
-        <div class="art dark"><img src="logos/ambitio-wordmark-white.svg" alt="Ambitio logo, white for dark backgrounds"></div>
-        <div class="meta"><div><b>Ambitio wordmark</b><span class="small">White, the parent brand</span></div><span class="small"><a href="logos/ambitio-wordmark-white.svg" download>SVG</a> · <a href="logos/ambitio-wordmark-white.png" download>PNG</a></span></div>
-      </div>
-      <div class="logo-tile">
-        <div class="art light"><img src="logos/ambitio-wordmark-black.svg" alt="Ambitio logo, black for light backgrounds"></div>
-        <div class="meta"><div><b>Ambitio wordmark · light</b><span class="small">Black, for light backgrounds</span></div><span class="small"><a href="logos/ambitio-wordmark-black.svg" download>SVG</a> · <a href="logos/ambitio-wordmark-black.png" download>PNG</a></span></div>
-      </div>
-      <div class="card">
-        <h3>Logo rules</h3>
-        <ul class="list">
+      <div class="block" id="logos">
+        <div class="block-head"><h3>Logos</h3><span class="small">The white wordmark is primary. Never recolour, stretch or add effects.</span></div>
+        <div class="grid g3">
+          <div class="logo-tile">
+            <div class="art dark"><img src="logos/nova-wordmark-white.svg" alt="Nova logo, primary, white wordmark for dark backgrounds"></div>
+            <div class="meta"><div><b>Nova · primary</b><span class="small">White, for dark backgrounds</span></div><span class="dl"><a href="logos/nova-wordmark-white.svg" download>SVG</a> · <a href="logos/nova-wordmark-white.png" download>PNG</a></span></div>
+          </div>
+          <div class="logo-tile">
+            <div class="art light"><img src="logos/nova-wordmark-black.svg" alt="Nova logo, black wordmark for light backgrounds"></div>
+            <div class="meta"><div><b>Nova · on light</b><span class="small">Black, for light backgrounds</span></div><span class="dl"><a href="logos/nova-wordmark-black.svg" download>SVG</a> · <a href="logos/nova-wordmark-black.png" download>PNG</a></span></div>
+          </div>
+          <div class="logo-tile">
+            <div class="art dark wide"><img src="logos/lockup-nova-ambitio-white.svg" alt="Nova and Ambitio lockup, white, for dark backgrounds"></div>
+            <div class="meta"><div><b>Lockup</b><span class="small">End cards and covers</span></div><span class="dl"><a href="logos/lockup-nova-ambitio-white.svg" download>SVG</a> · <a href="logos/lockup-nova-ambitio-white.png" download>PNG</a></span></div>
+          </div>
+          <div class="logo-tile">
+            <div class="art dark"><img src="logos/ambitio-wordmark-white.svg" alt="Ambitio logo, the parent brand, white for dark backgrounds"></div>
+            <div class="meta"><div><b>Ambitio</b><span class="small">Parent brand, white</span></div><span class="dl"><a href="logos/ambitio-wordmark-white.svg" download>SVG</a> · <a href="logos/ambitio-wordmark-white.png" download>PNG</a></span></div>
+          </div>
+          <div class="logo-tile">
+            <div class="art light"><img src="logos/ambitio-wordmark-black.svg" alt="Ambitio logo, black for light backgrounds"></div>
+            <div class="meta"><div><b>Ambitio · on light</b><span class="small">Parent brand, black</span></div><span class="dl"><a href="logos/ambitio-wordmark-black.svg" download>SVG</a> · <a href="logos/ambitio-wordmark-black.png" download>PNG</a></span></div>
+          </div>
+          <div class="logo-tile">
+            <div class="art dark icon"><img src="logos/nova-app-icon.png" alt="Nova app icon"></div>
+            <div class="meta"><div><b>App icon</b><span class="small">Profile picture, favicon</span></div><span class="dl"><a href="logos/nova-app-icon.png" download>PNG</a></span></div>
+          </div>
+        </div>
+        <ul class="rules">
           <li>White on footage and on the plate. Black only on light grounds.</li>
           <li>Clear space: the height of the wordmark on every side.</li>
           <li>At least 140 px wide on a 1080 wide frame.</li>
           <li>One logo per frame, except the lockup on covers and the end card.</li>
         </ul>
       </div>
-    </div>
 
-    <div class="sub-head" id="colour"><h3>Colour</h3><span class="small">Grey sets it up, white pays it off, amber marks the one thing that matters.</span></div>
-    <div class="grid g4">
-      <div class="swatch"><div class="chip" style="background:#090909;border-bottom:1px solid rgba(255,255,255,.08)"></div><div class="info"><div class="role">Background</div><div class="name">Nova black</div><div class="hex">#090909</div><div class="for">Every ground: plates, end cards, frames.</div></div></div>
-      <div class="swatch"><div class="chip" style="background:#EFA022"></div><div class="info"><div class="role">Primary</div><div class="name">Nova amber</div><div class="hex">#EFA022</div><div class="for">The one key phrase, number, name or action per frame.</div></div></div>
-      <div class="swatch"><div class="chip" style="background:#FFFFFF"></div><div class="info"><div class="role">Text</div><div class="name">White</div><div class="hex">#FFFFFF</div><div class="for">Payoff lines, captions, quotes.</div></div></div>
-      <div class="swatch"><div class="chip" style="background:#7F7F7F"></div><div class="info"><div class="role">Text muted</div><div class="name">Lead grey</div><div class="hex">#7F7F7F</div><div class="for">The lead-in before the payoff. On the plate only, not over footage.</div></div></div>
-      <div class="swatch"><div class="chip" style="background:#BFBFBF"></div><div class="info"><div class="role">Text meta</div><div class="name">Meta grey</div><div class="hex">#BFBFBF</div><div class="for">Programmes, roles, “Admitted to”.</div></div></div>
-      <div class="swatch"><div class="chip" style="background:#D58300"></div><div class="info"><div class="role">Accent</div><div class="name">Deep amber</div><div class="hex">#D58300</div><div class="for">Glows and the dark end of amber gradients. Never on text.</div></div></div>
-      <div class="swatch"><div class="chip" style="background:linear-gradient(180deg,rgba(255,255,255,.11),rgba(255,255,255,.02)),#141414"></div><div class="info"><div class="role">Surface</div><div class="name">Glass</div><div class="hex">#141414 · white 11% → 2%</div><div class="for">Every content card and chip. 1 px white 15% edge.</div></div></div>
-      <div class="swatch"><div class="chip" style="background:linear-gradient(110deg,rgba(65,53,36,.9),rgba(20,20,20,.9))"></div><div class="info"><div class="role">Surface warm</div><div class="name">Warm glass</div><div class="hex">110° #413524 → #141414</div><div class="for">Results and decisions only: the admit card.</div></div></div>
-    </div>
+      <div class="block" id="colour">
+        <div class="block-head"><h3>Colour</h3><span class="small">Widths are a rough guide to how much of a frame each colour gets.</span></div>
+        <div class="palette" aria-label="Nova palette in proportion">
+          <div class="on-dark" style="flex:46;background:#090909"><b>Nova black</b>#090909</div>
+          <div class="on-dark" style="flex:16;background:#141414"><b>Graphite</b>#141414</div>
+          <div class="on-dark" style="flex:9;background:#7F7F7F"><b>Lead grey</b>#7F7F7F</div>
+          <div class="on-light" style="flex:9;background:#BFBFBF"><b>Meta grey</b>#BFBFBF</div>
+          <div class="on-light" style="flex:11;background:#FFFFFF"><b>White</b>#FFFFFF</div>
+          <div class="on-light" style="flex:9;background:#EFA022"><b>Nova amber</b>#EFA022</div>
+        </div>
+        <div class="scroll" style="margin-top:28px">
+          <table class="table colours">
+            <tr><th>Role</th><th>Name</th><th>Hex</th><th>Where</th></tr>
+            <tr><td class="role">background</td><td>Nova black</td><td class="hex"><span class="dot" style="background:#090909"></span>#090909</td><td>Every ground: the plate, end cards, frames. Grade footage blacks to sit near it.</td></tr>
+            <tr><td class="role">surface</td><td>Graphite</td><td class="hex"><span class="dot" style="background:#141414"></span>#141414</td><td>Cards and chips, as graphite glass: white 10% to 4% over #121212 at 72%, 1 px white 14% edge.</td></tr>
+            <tr><td class="role">text</td><td>White</td><td class="hex"><span class="dot" style="background:#FFFFFF"></span>#FFFFFF</td><td>Payoff lines, captions, names, quotes.</td></tr>
+            <tr><td class="role">primary</td><td>Nova amber</td><td class="hex"><span class="dot" style="background:#EFA022"></span>#EFA022</td><td>The one key phrase, number, name or action in a frame. The journey line.</td></tr>
+            <tr><td class="role">accent</td><td>Deep amber</td><td class="hex"><span class="dot" style="background:#D58300"></span>#D58300</td><td>The dark end of amber gradients and glows only. Never on text.</td></tr>
+            <tr><td class="role">text muted</td><td>Lead grey</td><td class="hex"><span class="dot" style="background:#7F7F7F"></span>#7F7F7F</td><td>The lead-in before a white payoff, on the plate. Over footage the lead-in turns white.</td></tr>
+            <tr><td class="role">text meta</td><td>Meta grey</td><td class="hex"><span class="dot" style="background:#BFBFBF"></span>#BFBFBF</td><td>Roles, programmes, “Admitted to”, sources.</td></tr>
+          </table>
+        </div>
+      </div>
 
-    <div class="sub-head" id="type"><h3>Typography</h3><span class="small">Host Grotesk, from Google Fonts. Nothing else.</span></div>
-    <div class="grid g2">
-      <div class="card specimen">
-        <div class="big"><span class="lead">Earned</span> confidence.</div>
-        <div class="weights"><div><span>Regular</span>400 · display, story, quotes</div><div><span style="font-weight:500">Medium</span>500 · captions, names, chips</div><div><span style="font-weight:600;color:var(--color-primary)">SemiBold</span>600 · the key phrase only</div></div>
-        <p class="small" style="margin-top:24px">Big type stays Regular with tight tracking. Sentence case. Never bold a whole sentence, never go above 600, never add a second face.</p>
+      <div class="block" id="type">
+        <div class="block-head"><h3>Typography</h3><span class="small">Host Grotesk, a Google font. One face for everything.</span></div>
+        <div class="panel specimen">
+          <div class="big"><span class="lead">Specific,</span><br>not <span class="key">impressive.</span></div>
+          <div class="weights">
+            <div><div class="aa">Aa</div><h4>Regular 400</h4><p class="small">Display, story lines, quotes. Tracking −0.05em.</p></div>
+            <div><div class="aa" style="font-weight:500">Aa</div><h4>Medium 500</h4><p class="small">Captions, names, chips, buttons.</p></div>
+            <div><div class="aa" style="font-weight:600;color:var(--color-primary)">Aa</div><h4>SemiBold 600</h4><p class="small">The key phrase only. Never heavier.</p></div>
+          </div>
+        </div>
+        <div class="scroll" style="margin-top:28px">
+          <table class="table">
+            <tr><th>Role</th><th>Size at 1080 wide</th><th>Weight and tracking</th></tr>
+            <tr><td>Hook title</td><td class="hex">88 px · line 1.08</td><td>400, −0.05em. Key phrase 600 in amber.</td></tr>
+            <tr><td>Story line</td><td class="hex">72 px · line 1.13</td><td>400, −0.05em</td></tr>
+            <tr><td>Quote</td><td class="hex">64 px · line 1.13</td><td>400, −0.05em</td></tr>
+            <tr><td>Caption</td><td class="hex">54 px · line 1.2</td><td>500, −0.02em</td></tr>
+            <tr><td>Caption keyword</td><td class="hex">88 px · line 1.05</td><td>600, −0.04em</td></tr>
+            <tr><td>Name</td><td class="hex">64 px · line 72 px</td><td>500, −0.035em</td></tr>
+            <tr><td>Role, programme</td><td class="hex">34 px · line 44 px</td><td>400, −0.02em, meta grey</td></tr>
+            <tr><td>Label, chip</td><td class="hex">28 to 32 px</td><td>500, −0.01em, sentence case</td></tr>
+            <tr><td>Big number</td><td class="hex">200 to 220 px</td><td>400, −0.04em, tabular figures</td></tr>
+          </table>
+        </div>
       </div>
-      <div class="card scroll">
-        <table class="table">
-          <tr><th>Role</th><th>Size at 1080 wide</th><th>Weight · tracking</th></tr>
-          <tr><td>Hook title</td><td class="t">88 px · line 1.08</td><td>400 · −0.05em, key phrase 600 amber</td></tr>
-          <tr><td>Story line</td><td class="t">72 px · line 1.13</td><td>400 · −0.05em</td></tr>
-          <tr><td>Quote</td><td class="t">64 px · line 1.13</td><td>400 · −0.05em</td></tr>
-          <tr><td>Caption</td><td class="t">54 px · line 1.2</td><td>500 · −0.02em</td></tr>
-          <tr><td>Caption keyword</td><td class="t">88 px · line 1.05</td><td>600 · −0.04em</td></tr>
-          <tr><td>Name</td><td class="t">56 px · line 64 px</td><td>500 · −0.03em, amber</td></tr>
-          <tr><td>Role, programme</td><td class="t">34 px · line 44 px</td><td>400 · −0.02em, #BFBFBF</td></tr>
-          <tr><td>Chip</td><td class="t">28 to 32 px</td><td>500 · −0.01em</td></tr>
-          <tr><td>Series label</td><td class="t">26 px, capitals</td><td>500 · +0.12em</td></tr>
-          <tr><td>Big number</td><td class="t">200 to 220 px</td><td>400 · −0.04em, tabular</td></tr>
-        </table>
-      </div>
-    </div>
 
-    <div class="sub-head" id="surfaces"><h3>Corners, edges and light</h3><span class="small">No drop shadows. Edges are hairlines, light is amber.</span></div>
-    <div class="grid g4">
-      <div class="card"><h3>999 px</h3><p class="small">Pills and chips, the comment bar, buttons.</p></div>
-      <div class="card"><h3>44 px</h3><p class="small">Cards: glass, warm glass, essay, admit, stat capsule.</p></div>
-      <div class="card"><h3>32 px</h3><p class="small">Tiles and bars: logo tiles, compare bars, “before” states.</p></div>
-      <div class="card warm"><h3>Amber glow</h3><p class="small">Deep amber 35% to clear. On the end card, the admit pill and the end dot. Nowhere else.</p></div>
-    </div>
-    <p class="small" style="margin-top:16px">Edges: 1 px white at 10 to 18%. Text over footage: shadow black 45%, blur 6 px, 2 px down, nothing wider. If a bright frame still fights the text, a feathered darken behind it, at most 25%, never a box.</p>
+      <div class="block" id="surfaces">
+        <div class="block-head"><h3>Corners, edges and light</h3><span class="small">Hairline edges. One soft shadow under a card on footage, nothing else.</span></div>
+        <div class="shapes">
+          <div class="shape"><div class="box"><div class="s-pill">Success story</div></div><h4>Pill · 999 px</h4><p class="small">Chips, the comment bar, buttons.</p></div>
+          <div class="shape"><div class="box"><div class="s-card"></div></div><h4>Card · 44 px</h4><p class="small">Graphite glass: admit, essay, stat capsule.</p></div>
+          <div class="shape"><div class="box"><div class="s-tile"></div></div><h4>Tile · 32 px</h4><p class="small">Logo tiles, compare bars.</p></div>
+          <div class="shape"><div class="box"><div class="s-glow"></div></div><h4>Amber horizon</h4><p class="small">Low light from below the frame. The plate and the end card.</p></div>
+        </div>
+        <p class="note">Edges are 1 px white at 10 to 16%. Text over footage gets a shadow of black 45%, blur 6 px, 2 px down, nothing wider. If a bright frame still fights the text, a feathered darken behind it, at most 25%, never a box.</p>
+      </div>
 
-    <div class="sub-head" id="motion"><h3>Motion</h3><span class="small">Quick start, long soft landing. Then still.</span></div>
-    <div class="grid g2">
-      <div class="card scroll">
-        <table class="table">
-          <tr><th>Move</th><th>Curve</th><th>Time at 30 fps</th></tr>
-          <tr><td>Enter</td><td class="t">Ease out (expo) · cubic-bezier(0.16, 1, 0.3, 1)</td><td>Every arrival</td></tr>
-          <tr><td>Exit</td><td class="t">Ease in (expo) · cubic-bezier(0.7, 0, 0.84, 0)</td><td>6 to 9 frames, faster than it came</td></tr>
-          <tr><td>Travel</td><td class="t">Ease in-out (cubic) · cubic-bezier(0.65, 0, 0.35, 1)</td><td>The journey line, camera moves</td></tr>
-          <tr><td>Loop</td><td class="t">Linear</td><td>Only for backgrounds that never stop</td></tr>
-        </table>
-      </div>
-      <div class="card scroll">
-        <table class="table">
-          <tr><th>Element</th><th>How it moves</th><th>Duration</th></tr>
-          <tr><td>Caption word</td><td>Blur in from 8 px, in place</td><td class="t">4 f · 0.13 s</td></tr>
-          <tr><td>Keyword, chip</td><td>Settle 94% → 100%</td><td class="t">8 f · 0.27 s</td></tr>
-          <tr><td>Title line</td><td>Mask reveal, lines 5 f apart</td><td class="t">14 f · 0.47 s</td></tr>
-          <tr><td>Card</td><td>Rise 48 px and settle</td><td class="t">18 to 22 f · 0.6 to 0.73 s</td></tr>
-          <tr><td>Number</td><td>Odometer roll from 0</td><td class="t">18 f · 0.6 s</td></tr>
-          <tr><td>Strike</td><td>Draws left to right</td><td class="t">8 f · 0.27 s</td></tr>
-        </table>
+      <div class="block" id="motion">
+        <div class="block-head"><h3>Motion</h3><span class="small">Quick start, long soft landing. Then still.</span></div>
+        <div class="curves">
+          <div class="panel curve">
+            <svg viewBox="-4 -4 108 108" aria-hidden="true"><path d="M0 100H100M0 0H100" stroke="rgba(255,255,255,.1)" stroke-width="1" fill="none"/><path d="M0 100C16 0 30 0 100 0" stroke="#fff" stroke-width="2" fill="none" stroke-linecap="round"/><circle cx="100" cy="0" r="3.5" fill="#EFA022"/></svg>
+            <h4>Enter</h4><p class="small">Ease out, expo. Every arrival.</p><span class="mono">cubic-bezier(0.16, 1, 0.3, 1)</span>
+          </div>
+          <div class="panel curve">
+            <svg viewBox="-4 -4 108 108" aria-hidden="true"><path d="M0 100H100M0 0H100" stroke="rgba(255,255,255,.1)" stroke-width="1" fill="none"/><path d="M0 100C70 100 84 100 100 0" stroke="#fff" stroke-width="2" fill="none" stroke-linecap="round"/><circle cx="100" cy="0" r="3.5" fill="#EFA022"/></svg>
+            <h4>Exit</h4><p class="small">Ease in, expo. 6 to 9 frames, faster than it came.</p><span class="mono">cubic-bezier(0.7, 0, 0.84, 0)</span>
+          </div>
+          <div class="panel curve">
+            <svg viewBox="-4 -4 108 108" aria-hidden="true"><path d="M0 100H100M0 0H100" stroke="rgba(255,255,255,.1)" stroke-width="1" fill="none"/><path d="M0 100C65 100 35 0 100 0" stroke="#fff" stroke-width="2" fill="none" stroke-linecap="round"/><circle cx="100" cy="0" r="3.5" fill="#EFA022"/></svg>
+            <h4>Travel</h4><p class="small">Ease in-out, cubic. The journey line, camera moves.</p><span class="mono">cubic-bezier(0.65, 0, 0.35, 1)</span>
+          </div>
+          <div class="panel curve">
+            <svg viewBox="-4 -4 108 108" aria-hidden="true"><path d="M0 100H100M0 0H100" stroke="rgba(255,255,255,.1)" stroke-width="1" fill="none"/><path d="M0 100L100 0" stroke="#fff" stroke-width="2" fill="none" stroke-linecap="round"/><circle cx="100" cy="0" r="3.5" fill="#EFA022"/></svg>
+            <h4>Loop</h4><p class="small">Linear. Only for things that never stop.</p><span class="mono">linear</span>
+          </div>
+        </div>
+        <div class="scroll" style="margin-top:28px">
+          <table class="table">
+            <tr><th>Element</th><th>How it moves</th><th>Frames at 30 fps</th></tr>
+            <tr><td>Caption word</td><td>Blurs in from 8 px, in place, on its spoken frame</td><td class="hex">4 f · 0.13 s</td></tr>
+            <tr><td>Keyword, chip</td><td>Settles from 94% to 100% with opacity</td><td class="hex">8 f · 0.27 s</td></tr>
+            <tr><td>Title line</td><td>Rises out of a clipped line, lines 5 frames apart</td><td class="hex">14 f · 0.47 s</td></tr>
+            <tr><td>Card</td><td>Rises 48 px and settles</td><td class="hex">18 to 22 f · 0.6 to 0.73 s</td></tr>
+            <tr><td>Number</td><td>Rolls like an odometer from 0, tabular figures</td><td class="hex">18 f · 0.6 s</td></tr>
+            <tr><td>Strike</td><td>Draws left to right, once a video</td><td class="hex">8 f · 0.27 s</td></tr>
+            <tr><td>Anything leaving</td><td>Ease in, faster than it arrived, never a slow fade</td><td class="hex">6 to 9 f</td></tr>
+          </table>
+        </div>
+        <ul class="rows boxed" style="margin-top:28px">
+          <li><b>One continuous piece.</b> Something carries across every cut: the journey line, a card, a camera move. Never a run of slides.</li>
+          <li><b>Holds are still.</b> No idle drift, no floating cards, no pulsing. The next word or the next cut keeps it alive.</li>
+          <li><b>No bounce on text.</b> No elastic, glitch, scramble or typewriter captions. Typing only inside a UI, like the comment bar.</li>
+          <li><b>The element that matters gets the longer move.</b> Stagger groups 4 to 6 frames, four items at most.</li>
+        </ul>
       </div>
     </div>
-    <ul class="list" style="margin-top:20px;max-width:860px">
-      <li><b>One continuous piece.</b> Something carries across every cut: the journey line, a card, a camera move. Never a run of slides.</li>
-      <li><b>Holds are still.</b> No idle drift, no pulsing. The next word or the next cut keeps it alive.</li>
-      <li><b>No bounce on text.</b> No elastic, glitch, scramble or typewriter captions. Typing only inside a UI, like the comment bar.</li>
-      <li><b>The element that matters gets the longer move.</b> Stagger groups 8 to 12 frames, four at most.</li>
-    </ul>
   </div>
 </section>
 
 <!-- Canvas -->
-<section id="canvas">
+<section class="sec" id="canvas">
   <div class="wrap">
-    <div class="head">
-      <p class="kicker">03 · Canvas</p>
-      <h2><span class="lead">Built for the phone.</span><br>Safe from the buttons.</h2>
-    </div>
-    <div class="zone-wrap">
-      <div class="zone">
-        <div class="bad" style="top:0;height:14.06%"></div>
-        <div class="bad" style="bottom:0;height:35%"></div>
-        <div class="tag" style="top:8px">Top 270 px · app header</div>
-        <div class="tag" style="bottom:8px">Bottom 672 px · caption, audio, buttons</div>
-        <div class="ui" style="bottom:22%;height:30%"></div>
-        <div class="safe" style="left:8.15%;right:8.15%;top:14.06%;bottom:35%"></div>
-        <div class="band" style="top:15.5%;height:9%;background:rgba(255,255,255,.85)">Hook zone</div>
-        <div class="band" style="top:27%;height:18%;background:rgba(255,255,255,.35);color:#fff">Card zone</div>
-        <div class="band" style="top:45.5%;height:7%;background:rgba(239,160,34,.9)">Captions</div>
-        <div class="band" style="top:54.5%;height:9.5%;background:rgba(255,255,255,.18);color:#fff">Bottom band</div>
+    <div class="sec-label"><span class="n">03</span>Canvas</div>
+    <div>
+      <div class="head">
+        <h2><span class="lead">Built for the phone.</span><br>Safe from the buttons.</h2>
       </div>
-      <div>
-        <div class="grid g3" style="margin-bottom:24px">
-          <div class="card"><h3>Reel · 9:16</h3><p class="small">1080 × 1920. Primary. Every component is built at this size.</p></div>
-          <div class="card"><h3>Feed · 4:5</h3><p class="small">1080 × 1350. Carousels and feed video. Same type sizes.</p></div>
-          <div class="card"><h3>YouTube · 16:9</h3><p class="small">1920 × 1080. Webinars and long form. Scale type by 0.75.</p></div>
+      <div class="zone-wrap">
+        <div class="zone" aria-label="Safe zones on a 9:16 frame">
+          <div class="no" style="top:0;height:14.06%"><span style="top:10px">Top 270 px, app header</span></div>
+          <div class="no" style="bottom:0;height:35%"><span style="bottom:10px">Bottom 672 px, caption and buttons</span></div>
+          <div class="safe"></div>
+          <div class="z" style="top:15.1%;height:9.8%">Hook<i>290</i></div>
+          <div class="z" style="top:27.1%;height:24.9%">Cards<i>520 to 1000</i></div>
+          <div class="z cap" style="top:46.2%;height:5.6%">Captions<i>940</i></div>
+          <div class="z" style="top:54.2%;height:10.2%">Bottom band<i>1040 to 1236</i></div>
+          <div class="rail"><i></i><i></i><i></i><i></i></div>
         </div>
-        <ul class="list">
-          <li><b>Text lives between 270 px and 1248 px from the top</b>, inside 88 px side margins. That keeps the top 14% and bottom 35% clear, the margins widely quoted from Meta's Reels ad guidance. We use them for organic reels too, so one cut works as an ad.</li>
-          <li><b>The right edge carries the like, comment and share buttons.</b> Keep faces and keywords off it in the lower half.</li>
-          <li><b>Hook zone</b> from 290 px: the first words. <b>Card zone</b> 520 to 1000 px: one card at a time. <b>Captions</b> centred on 940 px, on the speaker's chest. <b>Bottom band</b> 1040 to 1236 px: the lower third or the journey line, never both.</li>
-          <li><b>A card takes over.</b> While a card is up, captions step aside: the card carries the words.</li>
-          <li><b>One focal element per scene</b>, three at most, at least 40% of the frame empty.</li>
-        </ul>
-        <p class="small" style="margin-top:16px">Safe-zone figures come from third-party summaries of Meta's guidance; check a preview on a phone before posting an ad.</p>
+        <div>
+          <div class="formats">
+            <div><h4>Reel · 9:16</h4><p class="small">1080 × 1920. Primary. Every graphic is built at this size.</p></div>
+            <div><h4>Feed · 4:5</h4><p class="small">1080 × 1350. Carousels and feed video. Same type sizes.</p></div>
+            <div><h4>YouTube · 16:9</h4><p class="small">1920 × 1080. Webinars and long form. Type at 0.75.</p></div>
+          </div>
+          <ul class="rows">
+            <li><b>Text lives between 270 px and 1248 px from the top</b>, inside 88 px side margins. That keeps the top 14% and bottom 35% clear, the margins widely quoted from Meta's Reels ad guidance, so one cut works as an organic reel and as an ad.</li>
+            <li><b>The right edge carries the like, comment and share buttons.</b> Keep faces and keywords off it in the lower half.</li>
+            <li><b>Hook</b> from 290 px: the first words. <b>Cards</b> 520 to 1000 px, one at a time. <b>Captions</b> centred on 940 px, on the speaker's chest, and they hold that place all reel. <b>Bottom band</b> 1040 to 1236 px: the lower third or the journey line, never both.</li>
+            <li><b>A card takes over.</b> While a card is up, captions step aside: the card carries the words.</li>
+            <li><b>One focal element per scene</b>, three at most, at least 40% of the frame empty.</li>
+          </ul>
+          <p class="note">Safe-zone figures come from third-party summaries of Meta's guidance. Check a preview on a phone before posting an ad.</p>
+        </div>
       </div>
     </div>
   </div>
 </section>
 
 <!-- Components -->
-<section id="components">
+<section class="sec" id="components">
   <div class="wrap">
-    <div class="head">
-      <p class="kicker">04 · Components</p>
-      <h2><span class="lead">Thirteen motion graphics.</span><br>Copy, paste, edit the words.</h2>
-      <p class="sub">Each one is a Cardboard code graphic at 1080 × 1920. Change only the <code>cfg</code> block at the top: words, times, positions. Everything else is the brand.</p>
+    <div class="sec-label"><span class="n">04</span>Graphics</div>
+    <div>
+      <div class="head">
+        <h2><span class="lead">Thirteen motion graphics.</span><br>Copy, paste, change the words.</h2>
+        <p class="sub">Each one is a Cardboard code graphic at 1080 × 1920. Change only the <code>cfg</code> block at the top: words, times, positions. Everything else is the brand.</p>
+      </div>
+      <div class="toolbar">
+        <div class="seg" id="ground-seg" role="group" aria-label="Ground"><button data-ground="auto" class="on">Suggested ground</button><button data-ground="footage">On footage</button><button data-ground="plate">On plate</button></div>
+        <button class="btn" id="safe-toggle">Show safe zone</button>
+      </div>
+      <div class="grid g3" id="component-grid">
+<!-- components:start -->
+        <article class="panel comp" id="c-hook-title" data-id="hook-title">
+          <div class="stage"><img class="poster" src="stills/hook-title.jpg" alt="Nova Hook title graphic, a still frame" width="540" height="960" loading="lazy"><div class="ground plate"></div><div class="inner"></div><div class="safe-ov"><div class="t"></div><div class="b"></div></div><div class="label"></div></div>
+          <div class="body">
+            <div class="row"><h3>Hook title</h3><span class="when">0 to 3 s</span></div>
+            <p class="use">The first words of the reel. Grey sets it up, white pays it off, amber on the one phrase that matters.</p>
+            <a class="file" href="components/hook-title.tsx">hook-title.tsx</a>
+          </div>
+        </article>
+        <article class="panel comp" id="c-caption-lockup" data-id="caption-lockup">
+          <div class="stage"><img class="poster" src="stills/caption-lockup.jpg" alt="Nova Caption lockup graphic, a still frame" width="540" height="960" loading="lazy"><div class="ground footage"></div><div class="inner"></div><div class="safe-ov"><div class="t"></div><div class="b"></div></div><div class="label"></div></div>
+          <div class="body">
+            <div class="row"><h3>Caption lockup</h3><span class="when">All A-roll</span></div>
+            <p class="use">Burned-in captions. Small connecting words, then the keyword large. Fill the word times from Cardboard&#x27;s transcript.</p>
+            <a class="file" href="components/caption-lockup.tsx">caption-lockup.tsx</a>
+          </div>
+        </article>
+        <article class="panel comp" id="c-lower-third" data-id="lower-third">
+          <div class="stage"><img class="poster" src="stills/lower-third.jpg" alt="Nova Lower third graphic, a still frame" width="540" height="960" loading="lazy"><div class="ground footage"></div><div class="inner"></div><div class="safe-ov"><div class="t"></div><div class="b"></div></div><div class="label"></div></div>
+          <div class="body">
+            <div class="row"><h3>Lower third</h3><span class="when">First 3 s of a speaker</span></div>
+            <p class="use">Who is talking and why they matter: a short amber label, the name, the credential. Once per person.</p>
+            <a class="file" href="components/lower-third.tsx">lower-third.tsx</a>
+          </div>
+        </article>
+        <article class="panel comp" id="c-chip" data-id="chip">
+          <div class="stage"><img class="poster" src="stills/chip.jpg" alt="Nova Chip graphic, a still frame" width="540" height="960" loading="lazy"><div class="ground footage"></div><div class="inner"></div><div class="safe-ov"><div class="t"></div><div class="b"></div></div><div class="label"></div></div>
+          <div class="body">
+            <div class="row"><h3>Chip</h3><span class="when">Any beat</span></div>
+            <p class="use">Category, step or result. Two words where you can. Amber only for the result.</p>
+            <a class="file" href="components/chip.tsx">chip.tsx</a>
+          </div>
+        </article>
+        <article class="panel comp" id="c-journey-line" data-id="journey-line">
+          <div class="stage"><img class="poster" src="stills/journey-line.jpg" alt="Nova Journey line graphic, a still frame" width="540" height="960" loading="lazy"><div class="ground plate"></div><div class="inner"></div><div class="safe-ov"><div class="t"></div><div class="b"></div></div><div class="label"></div></div>
+          <div class="body">
+            <div class="row"><h3>Journey line</h3><span class="when">Whole story</span></div>
+            <p class="use">The signature. One gold line under the whole story, a dot per beat, a glowing dot on the admit. It carries across every cut.</p>
+            <a class="file" href="components/journey-line.tsx">journey-line.tsx</a>
+          </div>
+        </article>
+        <article class="panel comp" id="c-stat-reveal" data-id="stat-reveal">
+          <div class="stage"><img class="poster" src="stills/stat-reveal.jpg" alt="Nova Stat reveal graphic, a still frame" width="540" height="960" loading="lazy"><div class="ground plate"></div><div class="inner"></div><div class="safe-ov"><div class="t"></div><div class="b"></div></div><div class="label"></div></div>
+          <div class="body">
+            <div class="row"><h3>Stat reveal</h3><span class="when">Proof beat</span></div>
+            <p class="use">One number that matters, rolling up. The unit small, the meaning under it. One per scene.</p>
+            <a class="file" href="components/stat-reveal.tsx">stat-reveal.tsx</a>
+          </div>
+        </article>
+        <article class="panel comp" id="c-admit-card" data-id="admit-card">
+          <div class="stage"><img class="poster" src="stills/admit-card.jpg" alt="Nova Admit card graphic, a still frame" width="540" height="960" loading="lazy"><div class="ground footage"></div><div class="inner"></div><div class="safe-ov"><div class="t"></div><div class="b"></div></div><div class="label"></div></div>
+          <div class="body">
+            <div class="row"><h3>Admit card</h3><span class="when">The payoff</span></div>
+            <p class="use">The decision moment of a success story, on graphite glass. The chime lands on the Admitted pill.</p>
+            <a class="file" href="components/admit-card.tsx">admit-card.tsx</a>
+          </div>
+        </article>
+        <article class="panel comp" id="c-compare-bars" data-id="compare-bars">
+          <div class="stage"><img class="poster" src="stills/compare-bars.jpg" alt="Nova Compare bars graphic, a still frame" width="540" height="960" loading="lazy"><div class="ground plate"></div><div class="inner"></div><div class="safe-ov"><div class="t"></div><div class="b"></div></div><div class="label"></div></div>
+          <div class="body">
+            <div class="row"><h3>Compare bars</h3><span class="when">Proof beat</span></div>
+            <p class="use">Them vs us. Grey is the usual way, amber is ours. The source always on screen.</p>
+            <a class="file" href="components/compare-bars.tsx">compare-bars.tsx</a>
+          </div>
+        </article>
+        <article class="panel comp" id="c-essay-card" data-id="essay-card">
+          <div class="stage"><img class="poster" src="stills/essay-card.jpg" alt="Nova Essay card graphic, a still frame" width="540" height="960" loading="lazy"><div class="ground plate"></div><div class="inner"></div><div class="safe-ov"><div class="t"></div><div class="b"></div></div><div class="label"></div></div>
+          <div class="body">
+            <div class="row"><h3>Essay card</h3><span class="when">Writing reels</span></div>
+            <p class="use">Essays, SOPs, statements. Clichés struck through, the real line highlighted. No fake window chrome.</p>
+            <a class="file" href="components/essay-card.tsx">essay-card.tsx</a>
+          </div>
+        </article>
+        <article class="panel comp" id="c-quote-card" data-id="quote-card">
+          <div class="stage"><img class="poster" src="stills/quote-card.jpg" alt="Nova Quote graphic, a still frame" width="540" height="960" loading="lazy"><div class="ground plate"></div><div class="inner"></div><div class="safe-ov"><div class="t"></div><div class="b"></div></div><div class="label"></div></div>
+          <div class="body">
+            <div class="row"><h3>Quote</h3><span class="when">Last story beat</span></div>
+            <p class="use">A student or parent in their own words, quoted exactly.</p>
+            <a class="file" href="components/quote-card.tsx">quote-card.tsx</a>
+          </div>
+        </article>
+        <article class="panel comp" id="c-comment-cta" data-id="comment-cta">
+          <div class="stage"><img class="poster" src="stills/comment-cta.jpg" alt="Nova Comment CTA graphic, a still frame" width="540" height="960" loading="lazy"><div class="ground plate"></div><div class="inner"></div><div class="safe-ov"><div class="t"></div><div class="b"></div></div><div class="label"></div></div>
+          <div class="body">
+            <div class="row"><h3>Comment CTA</h3><span class="when">Last 4 to 5 s</span></div>
+            <p class="use">Comment one word to get something useful. Only promise what someone will really send.</p>
+            <a class="file" href="components/comment-cta.tsx">comment-cta.tsx</a>
+          </div>
+        </article>
+        <article class="panel comp" id="c-end-card" data-id="end-card">
+          <div class="stage"><img class="poster" src="stills/end-card.jpg" alt="Nova End card graphic, a still frame" width="540" height="960" loading="lazy"><div class="ground "></div><div class="inner"></div><div class="safe-ov"><div class="t"></div><div class="b"></div></div><div class="label"></div></div>
+          <div class="body">
+            <div class="row"><h3>End card</h3><span class="when">Last 2 to 3 s</span></div>
+            <p class="use">Nova wordmark, by ambitio, one call to action. Cuts in over the last shot.</p>
+            <a class="file" href="components/end-card.tsx">end-card.tsx</a>
+          </div>
+        </article>
+        <article class="panel comp" id="c-nova-plate" data-id="nova-plate">
+          <div class="stage"><img class="poster" src="stills/nova-plate.jpg" alt="Nova Nova plate graphic, a still frame" width="540" height="960" loading="lazy"><div class="ground "></div><div class="inner"></div><div class="safe-ov"><div class="t"></div><div class="b"></div></div><div class="label"></div></div>
+          <div class="body">
+            <div class="row"><h3>Nova plate</h3><span class="when">No footage</span></div>
+            <p class="use">The ground for graphic-only scenes: near-black, a low amber horizon light, fine grain. Optional series line and progress rail.</p>
+            <a class="file" href="components/nova-plate.tsx">nova-plate.tsx</a>
+          </div>
+        </article>
+<!-- components:end -->
+        <article class="panel comp make">
+          <h3>Make a new graphic</h3>
+          <p class="use">Start from the closest graphic and change its <code>cfg</code>. A new one passes Cardboard's checks when it keeps these rules:</p>
+          <ul class="rows boxed">
+            <li>One <code>export default function Graphic({ time, width, height, assets })</code>, a pure function of <code>time</code>. Every constant lives inside it.</li>
+            <li>No hooks, <code>Date</code>, <code>window</code>, <code>Math.random</code>, CSS animations or transitions. Motion comes from <code>time</code>.</li>
+            <li><code>'Host Grotesk', Inter, sans-serif</code> on every text. No system fonts, no web addresses in <code>url()</code>.</li>
+            <li>Brand tokens in a <code>T</code> block, the same values as this page. Ease out to enter, ease in to leave, 30 fps.</li>
+            <li>Check it with <code>cb code check graphic.tsx --duration 5 --sheet review.jpg</code> before it goes in a reel.</li>
+          </ul>
+        </article>
+      </div>
+      <p class="note">Previews render the same source Cardboard runs, frame by frame. The soft grey “footage” is a stand-in for your A-roll.</p>
     </div>
-    <div class="toolbar">
-      <div class="seg" id="ground-seg"><button data-ground="auto" class="on">Suggested ground</button><button data-ground="footage">On footage</button><button data-ground="plate">On plate</button></div>
-      <button class="btn" id="safe-toggle">Show safe zone</button>
-    </div>
-    <div class="grid g3" id="component-grid"></div>
-    <p class="small" style="margin-top:18px">Previews render the same source Cardboard runs. The grey “footage” is a stand-in for your A-roll.</p>
   </div>
 </section>
 
 <!-- Recipes -->
-<section id="recipes">
+<section class="sec" id="recipes">
   <div class="wrap">
-    <div class="head">
-      <p class="kicker">05 · Recipes</p>
-      <h2><span class="lead">Four reels we make again and again.</span><br>Beat by beat.</h2>
-      <p class="sub">Times are a guide for a first cut. Beats land on the voice; big moves land on the music.</p>
-    </div>
-    <div class="grid g2">
-      <div class="card recipe">
-        <div class="top-r"><h3>Success story</h3><div class="meta-r"><span class="pill a">30 to 40 s</span><span class="pill">B-roll + plate</span><span class="pill">Journey line throughout</span></div></div>
-        <table class="beats">
-          <tr><td>0–2.5</td><td>Plate or the student's cut-out portrait</td><td><span class="c">Hook title</span> with the result as the key phrase. <span class="c">Chip</span> “Success story”.</td></tr>
-          <tr><td>2.5–8</td><td>B-roll: where they started</td><td><span class="c">Journey line</span> starts, step “Where it started”. <span class="c">Captions</span> if there is voice.</td></tr>
-          <tr><td>8–14</td><td>B-roll or A-roll: the hard part</td><td>Next step chip. One line of story per shot.</td></tr>
-          <tr><td>14–22</td><td>B-roll: the work (drafts, mentor call, dashboard)</td><td><span class="c">Essay card</span> or <span class="c">Stat reveal</span>.</td></tr>
-          <tr><td>22–27</td><td>B-roll: the decision moment</td><td><span class="c">Admit card</span>. End dot glows. Chime on the pill.</td></tr>
-          <tr><td>27–32</td><td>Plate or A-roll</td><td><span class="c">Quote</span>, exactly as said.</td></tr>
-          <tr><td>32–35</td><td>Cut to plate</td><td><span class="c">End card</span>.</td></tr>
-        </table>
+    <div class="sec-label"><span class="n">05</span>Recipes</div>
+    <div>
+      <div class="head">
+        <h2><span class="lead">Four reels we make again and again.</span><br>Beat by beat.</h2>
+        <p class="sub">Times are a guide for a first cut. Beats land on the voice; big moves land on the music.</p>
       </div>
-      <div class="card recipe">
-        <div class="top-r"><h3>Essay breakdown</h3><div class="meta-r"><span class="pill a">20 to 30 s</span><span class="pill">Plate with grid</span><span class="pill">Series</span></div></div>
-        <table class="beats">
-          <tr><td>0–2</td><td>Plate, grid on, series header “ESSAY BREAKDOWN · NAME”</td><td><span class="c">Hook title</span>: “Most essays open the same way.”</td></tr>
-          <tr><td>2–9</td><td>Plate</td><td><span class="c">Essay card</span>: two clichés, struck through. Pen sound on each.</td></tr>
-          <tr><td>9–15</td><td>Plate</td><td>Same card: the real line highlighted in amber.</td></tr>
-          <tr><td>15–21</td><td>A-roll: the mentor (optional)</td><td><span class="c">Lower third</span>, <span class="c">Captions</span>: why the real line works.</td></tr>
-          <tr><td>21–26</td><td>Plate</td><td><span class="c">Comment CTA</span>, or the <span class="c">End card</span>.</td></tr>
-        </table>
-      </div>
-      <div class="card recipe">
-        <div class="top-r"><h3>Mentor talking head</h3><div class="meta-r"><span class="pill a">30 to 60 s</span><span class="pill">A-roll led</span></div></div>
-        <table class="beats">
-          <tr><td>0–2</td><td>A-roll at 112%</td><td>The first spoken line is the hook: a question or an observation. <span class="c">Captions</span> from frame one.</td></tr>
-          <tr><td>2–5</td><td>A-roll at 100%</td><td><span class="c">Lower third</span>: credential first in the voice, then the name.</td></tr>
-          <tr><td>5–end</td><td>Jump cuts alternate 100% and 112%. A B-roll cutaway every 6 to 8 s, 1 to 2.5 s each.</td><td><span class="c">Chip</span> or <span class="c">Stat reveal</span> on the one number. Captions hold their place over B-roll.</td></tr>
-          <tr><td>last 3</td><td>Cut to plate</td><td><span class="c">End card</span>.</td></tr>
-        </table>
-      </div>
-      <div class="card recipe">
-        <div class="top-r"><h3>Number reel</h3><div class="meta-r"><span class="pill a">12 to 18 s</span><span class="pill">Plate only</span></div></div>
-        <table class="beats">
-          <tr><td>0–2</td><td>Plate</td><td><span class="c">Hook title</span>: the question the number answers.</td></tr>
-          <tr><td>2–8</td><td>Plate</td><td><span class="c">Compare bars</span>, source on screen. A tick per bar, a swell on the multiple.</td></tr>
-          <tr><td>8–12</td><td>Plate</td><td><span class="c">Stat reveal</span>: the one number to remember.</td></tr>
-          <tr><td>12–15</td><td>Plate</td><td><span class="c">End card</span>.</td></tr>
-        </table>
+      <div class="grid g2">
+        <div class="panel recipe">
+          <div class="top-r"><h3>Success story</h3><div class="meta-r"><b>30 to 40 s</b> · B-roll and plate</div></div>
+          <table class="beats">
+            <tr><td>0–2.5</td><td>Plate, or the student's cut-out portrait</td><td><span class="c">Hook title</span> with the result as the key phrase.</td></tr>
+            <tr><td>2.5–8</td><td>B-roll: where they started</td><td><span class="c">Journey line</span> starts at “Where it started”. <span class="c">Captions</span> if there is voice.</td></tr>
+            <tr><td>8–14</td><td>B-roll or A-roll: the hard part</td><td>The next step on the line. One line of story per shot.</td></tr>
+            <tr><td>14–22</td><td>B-roll: the work (drafts, mentor call, dashboard)</td><td><span class="c">Essay card</span> or <span class="c">Stat reveal</span>.</td></tr>
+            <tr><td>22–27</td><td>B-roll: the decision moment</td><td><span class="c">Admit card</span>. The end dot glows. Chime on the pill.</td></tr>
+            <tr><td>27–32</td><td>Plate or A-roll</td><td><span class="c">Quote</span>, exactly as said.</td></tr>
+            <tr><td>32–35</td><td>Cut to plate</td><td><span class="c">End card</span>.</td></tr>
+          </table>
+        </div>
+        <div class="panel recipe">
+          <div class="top-r"><h3>Essay breakdown</h3><div class="meta-r"><b>20 to 30 s</b> · Plate, series</div></div>
+          <table class="beats">
+            <tr><td>0–2</td><td>Plate with the series line “Essay breakdown with Saanvi”</td><td><span class="c">Hook title</span>: “Most essays open the same way.”</td></tr>
+            <tr><td>2–9</td><td>Plate</td><td><span class="c">Essay card</span>: two clichés, struck through. Pen sound on each.</td></tr>
+            <tr><td>9–15</td><td>Plate</td><td>Same card: the real line highlighted in amber.</td></tr>
+            <tr><td>15–21</td><td>A-roll: the mentor (optional)</td><td><span class="c">Lower third</span>, <span class="c">Captions</span>: why the real line works.</td></tr>
+            <tr><td>21–26</td><td>Plate</td><td><span class="c">Comment CTA</span>, or the <span class="c">End card</span>.</td></tr>
+          </table>
+        </div>
+        <div class="panel recipe">
+          <div class="top-r"><h3>Mentor talking head</h3><div class="meta-r"><b>30 to 60 s</b> · A-roll led</div></div>
+          <table class="beats">
+            <tr><td>0–2</td><td>A-roll at 112%</td><td>The first spoken line is the hook: a question or an observation. <span class="c">Captions</span> from frame one.</td></tr>
+            <tr><td>2–5</td><td>A-roll at 100%</td><td><span class="c">Lower third</span>: credential first in the voice, then the name.</td></tr>
+            <tr><td>5–end</td><td>Jump cuts alternate 100% and 112%. A B-roll cutaway every 6 to 8 s, 1 to 2.5 s each.</td><td><span class="c">Chip</span> or <span class="c">Stat reveal</span> on the one number. Captions hold their place over B-roll.</td></tr>
+            <tr><td>last 3</td><td>Cut to plate</td><td><span class="c">End card</span>.</td></tr>
+          </table>
+        </div>
+        <div class="panel recipe">
+          <div class="top-r"><h3>Number reel</h3><div class="meta-r"><b>12 to 18 s</b> · Plate only</div></div>
+          <table class="beats">
+            <tr><td>0–2</td><td>Plate</td><td><span class="c">Hook title</span>: the question the number answers.</td></tr>
+            <tr><td>2–8</td><td>Plate</td><td><span class="c">Compare bars</span>, source on screen. A tick per bar, a swell on the multiple.</td></tr>
+            <tr><td>8–12</td><td>Plate</td><td><span class="c">Stat reveal</span>: the one number to remember.</td></tr>
+            <tr><td>12–15</td><td>Plate</td><td><span class="c">End card</span>.</td></tr>
+          </table>
+        </div>
       </div>
     </div>
   </div>
 </section>
 
 <!-- Footage -->
-<section id="footage">
+<section class="sec" id="footage">
   <div class="wrap">
-    <div class="head">
-      <p class="kicker">06 · Footage and imagery</p>
-      <h2><span class="lead">Real people, real work.</span><br>Graded to sit on black.</h2>
-    </div>
-    <div class="grid g2">
-      <div class="card">
-        <h3>A-roll (people talking)</h3>
-        <ul class="list">
-          <li>Shoot vertical, 1080 × 1920 or larger. 4K leaves room to punch in.</li>
-          <li>Eyes about a third down the frame. Chest up. Centred or a little left, clear of the right-side buttons.</li>
-          <li>Clean sound beats everything: a lav or a close mic in a quiet room.</li>
-          <li>Cut dead air and false starts. Keep the pauses that land a point.</li>
-          <li>Hide jump cuts by alternating 100% and 112%. Punch in on the key line.</li>
-        </ul>
+    <div class="sec-label"><span class="n">06</span>Footage</div>
+    <div>
+      <div class="head">
+        <h2><span class="lead">Real people, real work.</span><br>Graded to sit on black.</h2>
       </div>
-      <div class="card">
-        <h3>B-roll (what it shows)</h3>
-        <ul class="list">
-          <li><b>Shot list:</b> the student at work (notebooks, drafts, laptop), a mentor on a call, the Nova dashboard, campus and city, the decision moment, hands and details.</li>
-          <li>1 to 2.5 s a shot, cut in on the word it shows. Captions hold their place.</li>
-          <li>Blur names, emails and scores that aren't ours to show.</li>
-          <li>Natural light and believable people. No stock smiles, no AI-plastic portraits, no tilted floating mockups.</li>
-        </ul>
-      </div>
-      <div class="card">
-        <h3>Grade</h3>
-        <ul class="list">
-          <li>Match every clip to the A-roll first.</li>
-          <li>Warm by a touch, by temperature, never an orange tint.</li>
-          <li>Blacks sit near #090909, so cuts to the Nova plate don't flash.</li>
-          <li>Skin stays natural. Ease saturation off blues and greens so amber stays the only warm accent on screen.</li>
-        </ul>
-      </div>
-      <div class="card">
-        <h3>Imagery</h3>
-        <ul class="list">
-          <li><b>Photography:</b> real students and mentors, cut out on black for covers (the portrait spills across the frame edge).</li>
-          <li><b>Screenshots:</b> the Nova dashboard in context of a real decision, full frame, no device frame.</li>
-          <li><b>Illustration:</b> none. Use the cards on this page instead.</li>
-          <li><b>Pace:</b> something new every 2 to 3 s. The hook is on screen in the first second.</li>
-        </ul>
+      <div class="cols">
+        <div>
+          <h3>A-roll, people talking</h3>
+          <ul class="rows boxed">
+            <li>Shoot vertical, 1080 × 1920 or larger. 4K leaves room to punch in.</li>
+            <li>Eyes about a third down the frame, chest up. Centred or a little left, clear of the right-side buttons.</li>
+            <li>Clean sound beats everything: a lav or a close mic in a quiet room.</li>
+            <li>Cut dead air and false starts. Keep the pauses that land a point.</li>
+            <li>Hide jump cuts by alternating 100% and 112%. Punch in on the key line.</li>
+          </ul>
+        </div>
+        <div>
+          <h3>B-roll, what it shows</h3>
+          <ul class="rows boxed">
+            <li><b>Shot list:</b> the student at work (notebooks, drafts, laptop), a mentor on a call, the Nova dashboard, campus and city, the decision moment, hands and details.</li>
+            <li>1 to 2.5 s a shot, cut in on the word it shows. Captions hold their place.</li>
+            <li>Blur names, emails and scores that aren't ours to show.</li>
+            <li>Natural light and believable people. No stock smiles, no generated portraits, no tilted floating mockups.</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Grade</h3>
+          <ul class="rows boxed">
+            <li>Match every clip to the A-roll first.</li>
+            <li>Warm by a touch, by temperature, never an orange tint.</li>
+            <li>Blacks sit near #090909, so cuts to the Nova plate don't flash.</li>
+            <li>Skin stays natural. Ease saturation off blues and greens so amber stays the only warm accent on screen.</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Imagery</h3>
+          <ul class="rows boxed">
+            <li><b>Photography:</b> real students and mentors, cut out on black for covers, the portrait spilling across the frame edge.</li>
+            <li><b>Screenshots:</b> the Nova dashboard at the moment of a real decision, full frame, no device frame.</li>
+            <li><b>Illustration:</b> none. The graphics on this page are the illustration system.</li>
+            <li><b>Pace:</b> something new every 2 to 3 s. The hook is on screen in the first second.</li>
+          </ul>
+        </div>
       </div>
     </div>
   </div>
 </section>
 
 <!-- Sound -->
-<section id="sound">
+<section class="sec" id="sound">
   <div class="wrap">
-    <div class="head">
-      <p class="kicker">07 · Sound</p>
-      <h2><span class="lead">Felt more than heard.</span><br>The voice always on top.</h2>
-    </div>
-    <div class="grid g3">
-      <div class="card">
-        <h3>Music</h3>
-        <p class="small">Warm and minimal: piano, soft electronic, light percussion. No lyrics under speech. Use only music you have the rights to. Duck it well under the voice; scene changes land on its beats.</p>
+    <div class="sec-label"><span class="n">07</span>Sound</div>
+    <div>
+      <div class="head">
+        <h2><span class="lead">Felt more than heard.</span><br>The voice always on top.</h2>
       </div>
-      <div class="card scroll">
-        <h3>Sound effects</h3>
-        <table class="table">
-          <tr><td>Card enters</td><td>soft whoosh</td></tr>
-          <tr><td>Step dot, chip</td><td>soft tick</td></tr>
-          <tr><td>Number roll</td><td>light ticks</td></tr>
-          <tr><td>Strike</td><td>pen scratch</td></tr>
-          <tr><td>Comment typing</td><td>soft keys</td></tr>
-          <tr><td>Admitted pill</td><td>warm chime</td></tr>
-          <tr><td>End card</td><td>low swell</td></tr>
-        </table>
-        <p class="small" style="margin-top:10px">Find them with <code>cb sfx search "soft whoosh"</code>.</p>
-      </div>
-      <div class="card">
-        <h3>Delivery</h3>
-        <p class="small">Export at about −14 LUFS integrated with peaks under −1 dBTP, the common target for social platforms. Check the reel once on a phone speaker and once on earphones.</p>
+      <div class="cols">
+        <div>
+          <h3>Music</h3>
+          <ul class="rows boxed">
+            <li>Warm and minimal: piano, soft electronic, light percussion.</li>
+            <li>No lyrics under speech. Duck it well under the voice; scene changes land on its beats.</li>
+            <li>Only music we have the rights to.</li>
+            <li><b>Delivery:</b> about −14 LUFS integrated, peaks under −1 dBTP, the common target for social platforms. Check once on a phone speaker and once on earphones.</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Sound effects</h3>
+          <table class="table">
+            <tr><td>Card enters</td><td>soft whoosh</td></tr>
+            <tr><td>Step dot, chip</td><td>soft tick</td></tr>
+            <tr><td>Number roll</td><td>light ticks</td></tr>
+            <tr><td>Strike</td><td>pen scratch</td></tr>
+            <tr><td>Comment typing</td><td>soft keys</td></tr>
+            <tr><td>Admitted pill</td><td>warm chime</td></tr>
+            <tr><td>End card</td><td>low swell</td></tr>
+          </table>
+          <p class="note">Find them in Cardboard with <code>cb sfx search "soft whoosh"</code>.</p>
+        </div>
       </div>
     </div>
   </div>
 </section>
 
 <!-- Voice -->
-<section id="voice">
+<section class="sec" id="voice">
   <div class="wrap">
-    <div class="head">
-      <p class="kicker">08 · Voice</p>
-      <h2><span class="lead">A perceptive mentor.</span><br>Short, plain, true.</h2>
-      <p class="sub">Sage first: expert judgement, perspective, honesty. Explorer second: curiosity, discovery. Elevated but not elitist, ambitious but not prestige-obsessed, warm but not sentimental. The student is the hero, never Nova.</p>
-    </div>
-    <div class="do-dont">
-      <div class="card">
-        <h3>Do</h3>
-        <ul class="list">
-          <li>Start with the student: a detail, a tension, a result. Nova appears only when it has a reason.</li>
-          <li>Short spoken sentences. Past tense for stories. “We” for Ambitio.</li>
-          <li>Real names, real numbers, real universities, quoted exactly, with a source.</li>
-          <li>One message per reel. Sentence case.</li>
-          <li><b>“Tutoring 200+ students took him all the way to 5 US universities.”</b></li>
-          <li><b>“Specific, not impressive. A real detail beats a big claim, every time.”</b></li>
-        </ul>
+    <div class="sec-label"><span class="n">08</span>Voice</div>
+    <div>
+      <div class="head">
+        <h2><span class="lead">A perceptive mentor.</span><br>Short, plain, true.</h2>
+        <p class="sub">Sage first: expert judgement, perspective, honesty. Explorer second: curiosity, discovery. The student is the hero, never Nova.</p>
       </div>
-      <div class="card">
-        <h3>Don't</h3>
-        <ul class="list no">
-          <li>Guarantee an admit, a scholarship, funding or a visa.</li>
-          <li>Show Ambitio-wide results as if they were Nova-only.</li>
-          <li>Em dashes, exclamation marks, all-caps drama, chained punctuation.</li>
-          <li>Hype words: bespoke, synergy, holistic, ecosystem, transformative, revolutionary, unparalleled, seamless, unlock your potential.</li>
-          <li>Meme voice (“slay”, “it's giving”) or empty exclusivity.</li>
-          <li><b>“Unlock your dream university with our transformative guidance!”</b></li>
-        </ul>
+      <div class="traits">
+        <div><h4>Elevated, not elitist</h4><p class="small">Expert, never exclusive.</p></div>
+        <div><h4>Ambitious, not prestige-obsessed</h4><p class="small">The fit, not the ranking.</p></div>
+        <div><h4>Warm, not sentimental</h4><p class="small">Real detail over big feeling.</p></div>
       </div>
-    </div>
-    <div class="grid g2" style="margin-top:20px">
-      <div class="card"><h3>Tagline</h3><p class="small">From the live site, quote it exactly: <b style="color:#fff">“Your shortcut to elite colleges abroad.”</b> Use it on end cards and ads, not inside stories.</p></div>
-      <div class="card"><h3>Call to action</h3><p class="small">“Request a call back”, as on nova.ambitio.club. On educational reels, a comment ask instead, and only for something we will really send.</p></div>
+      <div class="cols">
+        <div>
+          <h3>Do</h3>
+          <ul class="rows boxed">
+            <li>Start with the student: a detail, a tension, a result. Nova appears only when it has a reason.</li>
+            <li>Short spoken sentences. Past tense for stories. “We” for Ambitio.</li>
+            <li>Real names, real numbers, real universities, quoted exactly, with a source.</li>
+            <li>One message per reel. Sentence case.</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Don't</h3>
+          <ul class="rows boxed">
+            <li>Guarantee an admit, a scholarship, funding or a visa.</li>
+            <li>Show Ambitio-wide results as if they were Nova-only.</li>
+            <li>Em dashes, exclamation marks, all-caps drama, chained punctuation.</li>
+            <li>Hype words: bespoke, synergy, holistic, ecosystem, transformative, revolutionary, unparalleled, seamless, unlock your potential.</li>
+            <li>Meme voice (“slay”, “it's giving”) or empty exclusivity.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="examples">
+        <div class="panel"><p class="say">“Tutoring 200+ students took him all the way to 5 US universities.”</p><p class="small">Sounds like Nova: a real detail, a real result.</p></div>
+        <div class="panel"><p class="say no">“Unlock your dream university with our transformative guidance!”</p><p class="small">Not Nova: hype words, a promise, an exclamation mark.</p></div>
+        <div class="panel"><h4>Tagline</h4><p class="say" style="margin-top:8px">Your shortcut to elite colleges abroad.</p><p class="small">Quoted exactly from nova.ambitio.club. End cards and ads, not inside stories.</p></div>
+        <div class="panel"><h4>Call to action</h4><p class="say" style="margin-top:8px">Request a call back</p><p class="small">As on nova.ambitio.club. On educational reels, a comment ask instead, only for something we will really send.</p></div>
+      </div>
     </div>
   </div>
 </section>
 
 <!-- Skill -->
-<section id="skill">
+<section class="sec" id="skill">
   <div class="wrap">
-    <div class="head">
-      <p class="kicker">09 · Cardboard skill</p>
-      <h2><span class="lead">Teach it once.</span><br>The Nova reel skill.</h2>
-      <p class="sub">The brand kit decides how it looks. The skill decides how it is cut. Paste this into a new skill in Cardboard.</p>
+    <div class="sec-label"><span class="n">09</span>Skill</div>
+    <div>
+      <div class="head">
+        <h2><span class="lead">Teach it once.</span><br>The Nova reel skill.</h2>
+        <p class="sub">The brand kit decides how it looks. The skill decides how it is cut. Paste this into a new skill in Cardboard.</p>
+      </div>
+      <div class="toolbar"><button class="btn primary" id="copy-skill">Copy skill text</button><a class="btn" href="skill.md">Open skill.md</a></div>
+      <pre class="skill" id="skill-text">Loading the skill text…</pre>
     </div>
-    <div class="toolbar"><button class="btn primary" id="copy-skill">Copy skill text</button><a class="btn" href="skill.md">Open skill.md</a></div>
-    <pre class="skill" id="skill-text">Loading…</pre>
   </div>
 </section>
 
 <!-- Files -->
-<section id="files">
+<section class="sec" id="files">
   <div class="wrap">
-    <div class="head">
-      <p class="kicker">10 · Files</p>
-      <h2><span class="lead">Everything as files,</span><br>for people and for agents.</h2>
-    </div>
-    <div class="grid g2">
-      <a class="card file" href="brand.md"><div><b>brand.md</b><span>The whole guide as markdown. Give it to Cardboard as a source.</span></div><span>Open</span></a>
-      <a class="card file" href="tokens.json"><div><b>tokens.json</b><span>Colours, type, radii, motion as design tokens.</span></div><span>Open</span></a>
-      <a class="card file" href="skill.md"><div><b>skill.md</b><span>The Nova reel skill for Cardboard.</span></div><span>Open</span></a>
-      <a class="card file" href="llms.txt"><div><b>llms.txt</b><span>Map of this site for AI agents.</span></div><span>Open</span></a>
-      <a class="card file" href="components/index.json"><div><b>components/</b><span>The 13 graphics as .tsx files, plus index.json.</span></div><span>Open</span></a>
-      <a class="card file" href="#logos"><div><b>logos/</b><span>Nova, Ambitio and the lockup as SVG.</span></div><span>View</span></a>
+    <div class="sec-label"><span class="n">10</span>Files</div>
+    <div>
+      <div class="head">
+        <h2><span class="lead">Everything as files,</span><br>for people and for agents.</h2>
+      </div>
+      <ul class="files">
+        <li><a href="brand.md"><code>brand.md</code><span>The whole guide as markdown. Give it to Cardboard as a source.</span><em>Open</em></a></li>
+        <li><a href="nova-brand-guidelines.pdf"><code>nova-brand-guidelines.pdf</code><span>This page as a PDF, for a brand kit source or a printout.</span><em>Open</em></a></li>
+        <li><a href="tokens.json"><code>tokens.json</code><span>Colours, type, radii, motion and zones as design tokens.</span><em>Open</em></a></li>
+        <li><a href="skill.md"><code>skill.md</code><span>The Nova reel skill for Cardboard.</span><em>Open</em></a></li>
+        <li><a href="components/index.json"><code>components/</code><span>The 13 graphics as .tsx files, with index.json.</span><em>Open</em></a></li>
+        <li><a href="#logos"><code>logos/</code><span>Nova, Ambitio, the lockup and the app icon, as SVG and PNG.</span><em>View</em></a></li>
+        <li><a href="llms.txt"><code>llms.txt</code><span>A map of this site for AI agents.</span><em>Open</em></a></li>
+      </ul>
     </div>
   </div>
 </section>
@@ -475,17 +657,19 @@
 
 <footer>
   <div class="wrap">
-    <img src="logos/lockup-nova-ambitio-white.svg" alt="Nova by Ambitio" style="height:18px;width:auto">
-    <p>Nova by Ambitio · Video design system v1 · 18 December 2026.</p>
-    <p>Built from the Nova pages of the Ambitio “Insta” design system in Paper, nova.ambitio.club and the Ambitio brand and copy handbook.</p>
+    <img src="logos/lockup-nova-ambitio-white.svg" alt="Nova by Ambitio">
+    <div>
+      <p>Nova by Ambitio · Video design system, version 2 · 18 December 2026.</p>
+      <p>Built from the Nova pages of the Ambitio “Insta” design system in Paper, nova.ambitio.club and the Ambitio brand and copy handbook.</p>
+    </div>
   </div>
 </footer>
 
-<div class="toast" id="toast">Copied</div>
+<div class="toast" id="toast" role="status" aria-live="polite">Copied</div>
 
 <script src="https://unpkg.com/react@18.3.1/umd/react.production.min.js" crossorigin></script>
 <script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.production.min.js" crossorigin></script>
 <script src="https://unpkg.com/@babel/standalone@7.24.7/babel.min.js" crossorigin></script>
-<script src="app.js?v=1"></script>
+<script src="app.js?v=2"></script>
 </body>
 </html>

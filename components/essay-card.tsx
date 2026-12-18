@@ -1,5 +1,6 @@
 // Nova · Essay card
 // For any reel about writing: essays, SOPs, personal statements. A document card, one line per row.
+// No window dots or fake app chrome: the header names the document.
 // Clichés get struck through (grey), the real moment gets the amber highlight.
 // Strike at most once a video. 1080 x 1920 (9:16). Edit only cfg.
 // 'at' is when the row appears, 'markAt' when its mark draws (seconds from item start).
@@ -9,7 +10,7 @@ export default function Graphic({ time, width, height }) {
     out: 6.4, // null keeps it until the item ends
     top: 520,
     header: 'Common App · Personal essay',
-    meta: 'Line 1 of 650 words',
+    meta: 'Opening lines',
     rows: [
       { text: 'Since childhood, I have been passionate about business.', at: 0.6, mark: 'strike', markAt: 1.6 },
       { text: 'Failure taught me resilience.', at: 1.9, mark: 'strike', markAt: 2.7 },
@@ -21,6 +22,7 @@ export default function Graphic({ time, width, height }) {
     amber: '#EFA022',
     white: '#FFFFFF',
     lead: '#7F7F7F',
+    meta: '#BFBFBF',
     font: "'Host Grotesk', Inter, sans-serif",
   };
   const fr = (n) => n / 30;
@@ -42,24 +44,18 @@ export default function Graphic({ time, width, height }) {
           top: cfg.top,
           width: 904,
           boxSizing: 'border-box',
-          padding: '40px 56px 56px',
+          padding: '48px 56px 60px',
           borderRadius: 44,
-          background: 'linear-gradient(180deg, rgba(255,255,255,0.11) 0%, rgba(255,255,255,0.02) 100%), rgba(14,14,14,0.72)',
-          border: '1px solid rgba(255,255,255,0.15)',
+          background: 'linear-gradient(180deg, rgba(255,255,255,0.10) 0%, rgba(255,255,255,0.04) 100%), rgba(18,18,18,0.72)',
+          border: '1px solid rgba(255,255,255,0.14)',
+          boxShadow: 'inset 0 1px 0 rgba(255,255,255,0.08), 0 40px 120px rgba(0,0,0,0.35)',
           opacity: card * (1 - leave),
           transform: `translateY(${(1 - card) * 40 + leave * 24}px)`,
         }}
       >
-        <div style={{ display: 'flex', alignItems: 'center', gap: 10, marginBottom: 36 }}>
-          {[0, 1, 2].map((k) => (
-            <div key={k} style={{ width: 12, height: 12, borderRadius: 6, background: 'rgba(255,255,255,0.22)' }} />
-          ))}
-          <div style={{ marginLeft: 12, fontSize: 24, fontWeight: 500, color: T.lead, flex: 1 }}>{cfg.header}</div>
-          {cfg.meta ? (
-            <div style={{ fontSize: 20, color: T.lead, padding: '8px 16px', borderRadius: 999, background: 'rgba(255,255,255,0.05)' }}>
-              {cfg.meta}
-            </div>
-          ) : null}
+        <div style={{ display: 'flex', alignItems: 'baseline', justifyContent: 'space-between', gap: 24, marginBottom: 44 }}>
+          <div style={{ fontSize: 30, fontWeight: 500, color: T.meta, letterSpacing: '-0.01em' }}>{cfg.header}</div>
+          {cfg.meta ? <div style={{ fontSize: 26, color: T.lead, letterSpacing: '-0.01em', whiteSpace: 'nowrap' }}>{cfg.meta}</div> : null}
         </div>
         {cfg.rows.map((row, i) => {
           const e = easeOut(prog(row.at, fr(12)));
@@ -67,17 +63,17 @@ export default function Graphic({ time, width, height }) {
           const struck = row.mark === 'strike';
           const shade = struck ? mix(255, 127, m) : 255;
           return (
-            <div key={i} style={{ display: 'flex', gap: 24, marginTop: i === 0 ? 0 : 28, overflow: 'hidden', paddingBottom: 6 }}>
-              <div style={{ width: 28, fontSize: 24, color: T.lead, paddingTop: 12, opacity: e }}>{i + 1}</div>
+            <div key={i} style={{ display: 'flex', gap: 28, marginTop: i === 0 ? 0 : 34, overflow: 'hidden', paddingBottom: 6 }}>
+              <div style={{ width: 30, fontSize: 28, color: T.lead, paddingTop: 14, opacity: e, fontVariantNumeric: 'tabular-nums' }}>{i + 1}</div>
               <div style={{ flex: 1, transform: `translateY(${(1 - e) * 110}%)`, opacity: e }}>
                 <span
                   style={{
-                    fontSize: 44,
-                    lineHeight: '56px',
+                    fontSize: 50,
+                    lineHeight: '62px',
                     letterSpacing: '-0.03em',
                     color: `rgb(${shade},${shade},${shade})`,
                     backgroundImage: struck
-                      ? 'linear-gradient(rgba(255,255,255,0.75), rgba(255,255,255,0.75))'
+                      ? 'linear-gradient(rgba(255,255,255,0.8), rgba(255,255,255,0.8))'
                       : 'linear-gradient(rgba(239,160,34,0.32), rgba(239,160,34,0.32))',
                     backgroundRepeat: 'no-repeat',
                     backgroundPosition: struck ? '0 58%' : '0 50%',

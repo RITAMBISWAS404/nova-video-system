@@ -1,7 +1,7 @@
 // Nova · Stat reveal
 // One number that matters, rolling up like an odometer, its unit small beside it,
 // one or two lines under it saying what it means. One per scene.
-// 1080 x 1920 (9:16). Edit only cfg. style: 'type' (amber figure) | 'capsule' (amber card).
+// 1080 x 1920 (9:16). Edit only cfg. style: 'type' (amber figure) | 'capsule' (dark figure on a solid amber card).
 export default function Graphic({ time, width, height }) {
   const cfg = {
     in: 0.2,
@@ -17,6 +17,7 @@ export default function Graphic({ time, width, height }) {
   const T = {
     amber: '#EFA022',
     white: '#FFFFFF',
+    ink: '#090909',
     font: "'Host Grotesk', Inter, sans-serif",
   };
   const fr = (n) => n / 30;
@@ -34,7 +35,7 @@ export default function Graphic({ time, width, height }) {
   const chars = cfg.value.split('');
   const digitsAfter = (i) => chars.slice(i + 1).filter((c) => c >= '0' && c <= '9').length;
   const numIn = easeOut(prog(numStart, fr(6)));
-  const color = capsule ? T.white : T.amber;
+  const color = capsule ? T.ink : T.amber;
 
   const figure = (
     <div style={{ display: 'flex', alignItems: 'baseline', color, opacity: numIn }}>
@@ -75,7 +76,8 @@ export default function Graphic({ time, width, height }) {
             style={{
               borderRadius: 44,
               padding: '48px 56px 64px',
-              background: 'linear-gradient(180deg, #EFA022 0%, rgba(239,160,34,0.88) 55%, rgba(213,131,0,0.18) 100%)',
+              background: 'linear-gradient(180deg, #F4B54A 0%, #EFA022 45%)',
+              boxShadow: 'inset 0 1px 0 rgba(255,255,255,0.35)',
               opacity: cardIn,
               transform: `scale(${0.96 + 0.04 * cardIn})`,
               transformOrigin: 'left top',

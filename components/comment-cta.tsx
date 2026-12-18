@@ -69,7 +69,7 @@ export default function Graphic({ time, width, height }) {
           display: 'flex',
           alignItems: 'center',
           gap: 24,
-          background: 'linear-gradient(180deg, rgba(255,255,255,0.11) 0%, rgba(255,255,255,0.03) 100%), rgba(14,14,14,0.72)',
+          background: 'linear-gradient(180deg, rgba(255,255,255,0.10) 0%, rgba(255,255,255,0.04) 100%), rgba(18,18,18,0.72)',
           border: `1px solid rgba(239,160,34,${0.15 + 0.45 * sent})`,
           boxShadow: `0 0 ${60 * sent}px rgba(239,160,34,${0.25 * sent})`,
           opacity: bar,

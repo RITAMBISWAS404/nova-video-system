@@ -4,7 +4,8 @@
 
 ## Guidelines
 - [Visual guide](https://ritambiswas404.github.io/nova-video-system/): logos, colours, type, motion, canvas, components, recipes, footage, sound, voice
-- [brand.md](https://ritambiswas404.github.io/nova-video-system/brand.md): the whole guide as markdown
+- [brand.md](https://ritambiswas404.github.io/nova-video-system/brand.md): the whole guide as markdown, laid out like a brand kit (logos, colors, typefaces, corner radii and shadows, motion, voice, imagery)
+- [nova-brand-guidelines.pdf](https://ritambiswas404.github.io/nova-video-system/nova-brand-guidelines.pdf): the visual guide as a PDF
 - [tokens.json](https://ritambiswas404.github.io/nova-video-system/tokens.json): design tokens
 - [skill.md](https://ritambiswas404.github.io/nova-video-system/skill.md): the Nova reel skill (questions, steps, rules)
 
@@ -29,3 +30,7 @@
 - [Nova wordmark, black](https://ritambiswas404.github.io/nova-video-system/logos/nova-wordmark-black.svg)
 - [Lockup, white](https://ritambiswas404.github.io/nova-video-system/logos/lockup-nova-ambitio-white.svg)
 - [Ambitio wordmark, white](https://ritambiswas404.github.io/nova-video-system/logos/ambitio-wordmark-white.svg)
+- [Nova app icon](https://ritambiswas404.github.io/nova-video-system/logos/nova-app-icon.png)
+
+## Stills
+One 540 x 960 frame of each motion graphic, in stills/<id>.jpg, for example [admit-card.jpg](https://ritambiswas404.github.io/nova-video-system/stills/admit-card.jpg).
